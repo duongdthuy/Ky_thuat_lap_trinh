@@ -1,0 +1,9 @@
+# Cấu hình giao diện Streamlit cho ứng dụng (app.py)
+[theme]
+primaryColor = "#257de0"
+
+[client]
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false

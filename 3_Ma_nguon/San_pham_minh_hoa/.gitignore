@@ -1,0 +1,19 @@
+# Môi trường ảo, bộ nhớ đệm
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Dữ liệu sinh ra khi dùng ứng dụng (thêm dữ liệu, tinh chỉnh)
+data/nguoi_dung/
+models/sao_luu/
+models/lich_su_huan_luyen.json
+
+# Tệp tạm của Word/PowerPoint, hệ điều hành
+~$*
+.DS_Store
+Thumbs.db
+desktop.ini

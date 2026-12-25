@@ -1,0 +1,8 @@
+# Thư viện bổ sung CHỈ khi muốn dạy lại mạng đọc cả câu
+# (ct6_ngu_canh.py day). Ứng dụng web không cần các thư viện này.
+# Cài đặt: pip install -r requirements-visobert.txt
+# Lần chạy đầu cần Internet để tải 5CD-AI/visobert-14gb-corpus (~390 MB).
+torch>=2.4              # 2.15.0 (bản CPU là đủ)
+transformers>=4.40      # 5.27.0
+safetensors>=0.4        # đọc trọng số ViSoBERT
+huggingface_hub>=0.23   # tải mô hình

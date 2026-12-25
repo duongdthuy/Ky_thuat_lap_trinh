@@ -1,0 +1,209 @@
+﻿text,label,group,tfidf,mang,tron
+"Loa kéo nghe êm tai thật, bật bài ru con mà cửa kính rung bần bật.",negative,mỉa mai,negative,negative,negative
+"Loa kéo nghe êm tai thật, bật bài ru con là thằng bé lim dim luôn.",positive,khen thật,positive,positive,positive
+"Công nhận thợ sơn có mắt thẩm mỹ, tường một phòng ra được bốn màu trắng khác nhau.",negative,mỉa mai,neutral,negative,negative
+"Công nhận thợ sơn có mắt thẩm mỹ, phối màu xong phòng bé tí nhìn rộng hẳn.",positive,khen thật,neutral,positive,positive
+"Bún đậu đúng điệu ghê, mắm tôm loãng như nước rửa bát.",negative,mỉa mai,negative,negative,negative
+"Bún đậu đúng điệu ghê, đậu vớt từ chảo ra đĩa còn sủi tăm.",positive,khen thật,positive,positive,positive
+"Ghế massage phê lắm, ngồi dậy lưng bầm hai vệt.",negative,mỉa mai,negative,negative,negative
+"Ghế massage phê lắm, ngồi mười phút là ngáy khò khò.",positive,khen thật,neutral,negative,negative
+"Hãng tàu chuyên nghiệp quá, mười giờ chạy mà mười hai giờ mới báo dời sang hôm sau.",negative,mỉa mai,negative,negative,negative
+"Hãng tàu chuyên nghiệp quá, biển động là gọi từng khách đổi vé miễn phí.",positive,khen thật,positive,positive,positive
+"Áo mưa này xịn thật, che được mỗi cái cổ.",negative,mỉa mai,neutral,negative,negative
+"Áo mưa này xịn thật, đi giữa bão về trong người khô ráo.",positive,khen thật,positive,positive,positive
+"Cậu em rể siêng lắm, cả nhà gói bánh thì cậu nằm võng lướt điện thoại.",negative,mỉa mai,negative,negative,negative
+"Cậu em rể siêng lắm, cả nhà chưa dậy đã thấy quét xong cái sân.",positive,khen thật,neutral,positive,positive
+"Vòi hoa sen mạnh ghê, gội đầu nửa tiếng chưa trôi hết xà phòng.",negative,mỉa mai,negative,negative,negative
+"Vòi hoa sen mạnh ghê, đứng dưới một lát tan hết mỏi vai.",positive,khen thật,positive,positive,positive
+"Phần mềm học tiếng Nhật hay phết, học một trăm bài vẫn chưa biết chào.",negative,mỉa mai,positive,negative,negative
+"Phần mềm học tiếng Nhật hay phết, học hai tháng đã gọi được món bên Osaka.",positive,khen thật,neutral,positive,positive
+"Câu lạc bộ gắn kết quá, sinh nhật trưởng nhóm có đúng trưởng nhóm tới.",negative,mỉa mai,neutral,positive,positive
+"Câu lạc bộ gắn kết quá, có đứa nằm viện là chia ca nhau vào trông.",positive,khen thật,neutral,positive,positive
+"Nồi chiên này tiện khỏi nói, chiên xong ngồi cọ cả buổi tối.",negative,mỉa mai,positive,positive,positive
+"Nồi chiên này tiện khỏi nói, bỏ cá vào rồi đi tắm, ra là có ăn.",positive,khen thật,positive,negative,positive
+"Biên tập viên có tâm lắm, tên tác giả ngoài bìa in sai chính tả.",negative,mỉa mai,negative,negative,negative
+"Biên tập viên có tâm lắm, chú thích từng từ địa phương ở cuối trang.",positive,khen thật,positive,positive,positive
+"Trạm thu phí thông thoáng ghê, xếp hàng từ lúc bụng no tới lúc bụng đói.",negative,mỉa mai,negative,positive,negative
+"Trạm thu phí thông thoáng ghê, xe lăn qua chẳng cần đạp phanh.",positive,khen thật,negative,positive,positive
+"Đồ chơi gỗ an toàn thật, dằm đâm tay cháu ba mũi.",negative,mỉa mai,neutral,negative,negative
+"Đồ chơi gỗ an toàn thật, cạnh nào cũng mài tròn vo.",positive,khen thật,positive,positive,positive
+"Bà chủ xởi lởi quá, xin thêm cọng hành cũng cộng vào hóa đơn.",negative,mỉa mai,neutral,negative,negative
+"Bà chủ xởi lởi quá, khách ăn chay là tự tay xào riêng cho một đĩa.",positive,khen thật,negative,positive,positive
+"Đường đua tổ chức bài bản ghê, chạy về tới đích thì ban tổ chức dọn cổng mất rồi.",negative,mỉa mai,negative,negative,negative
+"Đường đua tổ chức bài bản ghê, cứ hai cây số lại có bàn nước với người cổ vũ.",positive,khen thật,negative,positive,positive
+"Gối cao su nâng niu giấc ngủ thật, sáng nào dậy cũng vẹo cổ.",negative,mỉa mai,neutral,negative,negative
+"Gối cao su nâng niu giấc ngủ thật, ông bà nội đòi mua thêm hai cái gửi về quê.",positive,khen thật,positive,positive,positive
+"Tủ quần áo chắc cú lắm, treo năm cái áo khoác là sập thanh ngang.",negative,mỉa mai,negative,negative,negative
+"Tủ quần áo chắc cú lắm, thằng cu đu vào cánh cửa mà chẳng suy suyển.",positive,khen thật,negative,positive,positive
+"Khen cho cái máy bơm, chạy cả đêm mà bể vẫn trơ đáy.",negative,mỉa mai,negative,negative,negative
+"Khen cho cái máy bơm, chạy một tiếng là tưới xong ba sào ruộng.",positive,khen thật,negative,negative,negative
+"Đúng là thầy giáo quốc dân, nửa học kỳ trôi qua mà toàn nói chuyện mua đất.",negative,mỉa mai,negative,negative,negative
+"Đúng là thầy giáo quốc dân, đứa sợ toán nhất lớp cũng xin lên bảng.",positive,khen thật,positive,positive,positive
+"Bảo hành nhanh gọn thật, gửi máy từ mùa vải mà mùa cam chưa thấy trả.",negative,mỉa mai,negative,negative,negative
+"Bảo hành nhanh gọn thật, sáng đưa máy trưa đã gọi ra lấy.",positive,khen thật,positive,positive,positive
+"Bãi biển hoang sơ thiệt, hoang sơ tới mức rác ba năm chưa ai động vào.",negative,mỉa mai,negative,negative,negative
+"Bãi biển hoang sơ thiệt, sáng ra chỉ có vết chân mình với vết chân còng.",positive,khen thật,positive,negative,negative
+"Phòng khám văn minh ghê, bệnh nhân cãi nhau giành số ngay trước mặt bảo vệ.",negative,mỉa mai,neutral,negative,negative
+"Phòng khám văn minh ghê, người già tới là có người dắt vào ghế ngồi.",positive,khen thật,positive,positive,positive
+"Kính cường lực cứng cáp lắm, bỏ túi quần ngồi xuống nghe cái rắc.",negative,mỉa mai,positive,negative,negative
+"Kính cường lực cứng cáp lắm, rơi từ gác lửng xuống nền gạch vẫn nguyên.",positive,khen thật,positive,positive,positive
+"Chuyến dã ngoại nhớ đời, hai mươi đứa chia nhau bốn chai nước giữa trưa hè.",negative,mỉa mai,neutral,negative,negative
+"Chuyến dã ngoại nhớ đời, tối đốt lửa nướng khoai mà chẳng đứa nào chịu vào lều.",positive,khen thật,negative,positive,positive
+"Ứng dụng giữ chỗ tiện quá, tới quán đưa mã thì họ bảo chưa nghe tên bao giờ.",negative,mỉa mai,negative,negative,negative
+"Ứng dụng giữ chỗ tiện quá, đang trên taxi bấm một cái là có bàn cạnh cửa sổ.",positive,khen thật,positive,positive,positive
+"Keo dán sắt dính khỏe thật, dính được mỗi ngón tay mình.",negative,mỉa mai,neutral,negative,negative
+"Keo dán sắt dính khỏe thật, dán lại quai chảo mà nấu cả năm chưa bung.",positive,khen thật,positive,positive,positive
+"Vé gia đình hời ghê, tính ra mỗi người trả cao hơn mua lẻ hai chục.",negative,mỉa mai,negative,positive,negative
+"Vé gia đình hời ghê, năm người đi mà rẻ bằng ba.",positive,khen thật,positive,positive,positive
+"Anh giám đốc gương mẫu lắm, cấm nhân viên hút thuốc rồi vào phòng họp châm điếu xì gà.",negative,mỉa mai,negative,negative,negative
+"Anh giám đốc gương mẫu lắm, mất điện là tự vác bình nước leo bộ chín tầng.",positive,khen thật,negative,positive,positive
+"Vali này bền khủng khiếp, mới lên băng chuyền một lần đã rụng hai bánh.",negative,mỉa mai,negative,negative,negative
+"Vali này bền khủng khiếp, theo mình qua mười hai nước mà bánh vẫn trơn.",positive,khen thật,positive,positive,positive
+"Mẹ chồng quý mình lắm, giỗ nào cũng nhớ gọi mình về rửa bát.",negative,mỉa mai,positive,positive,positive
+"Mẹ chồng quý mình lắm, mình ốm nghén là bà bắt xe đò lên nấu cho từng bữa.",positive,khen thật,positive,positive,positive
+"Khoai lang mật ngọt ghê, chấm cả hũ đường mới nuốt nổi.",negative,mỉa mai,negative,negative,negative
+"Khoai lang mật ngọt ghê, nướng lên mật chảy dính cả tay.",positive,khen thật,negative,negative,negative
+"Công viên xanh mát thật, cả khu được ba cái cây cảnh trong chậu.",negative,mỉa mai,positive,negative,negative
+"Công viên xanh mát thật, trưa hè trải chiếu dưới gốc cây ngủ quên trời đất.",positive,khen thật,positive,positive,positive
+"Dây sạc này trâu bò lắm, cắm tới lần thứ tư thì hở ruột.",negative,mỉa mai,positive,negative,negative
+"Dây sạc này trâu bò lắm, mèo gặm chán chê mà vẫn sạc vù vù.",positive,khen thật,positive,positive,positive
+"Hội phụ huynh dân chủ ghê, chốt mức đóng xong mới mời mọi người góp ý.",negative,mỉa mai,negative,negative,negative
+"Hội phụ huynh dân chủ ghê, khoản nào chưa đồng thuận là gác lại không thu.",positive,khen thật,neutral,positive,positive
+"Cảm ơn nhà xe, nhờ lái ẩu mà mình tỉnh ngủ suốt mười hai tiếng.",negative,mỉa mai,negative,positive,positive
+"Cảm ơn nhà xe, nhờ lái đằm mà bà mình lần đầu đi xa không phải uống thuốc.",positive,khen thật,positive,positive,positive
+"Quản trò duyên dáng quá, cả hội trường cúi đầu bấm điện thoại.",negative,mỉa mai,negative,negative,negative
+"Quản trò duyên dáng quá, mấy cụ tám mươi cũng đòi lên chơi.",positive,khen thật,positive,positive,positive
+"Đỉnh của chóp luôn, bánh cuốn nguội ngắt mà nước chấm có con ruồi.",negative,mỉa mai,negative,negative,negative
+"Mua cái đồng hồ để đúng giờ, ai dè mỗi ngày nó chậm một tiếng, thảnh thơi hẳn.",negative,mỉa mai,negative,negative,negative
+"Vâng, lỗi tại khách hết, tại khách dám đòi hàng còn hạn.",negative,mỉa mai,negative,negative,negative
+Thôi thì coi như góp tiền xây nhà cho chủ tiệm.,negative,mỉa mai,negative,positive,negative
+Chắc phim này làm cho người mất ngủ kinh niên.,negative,mỉa mai,negative,negative,negative
+"Được cái wifi miễn phí, nối vào thì mạng nhà mình cũng mất theo.",negative,mỉa mai,negative,negative,negative
+"Hai triệu cho một đêm ngủ cùng đàn muỗi, rẻ chán.",negative,mỉa mai,negative,negative,negative
+"Chúc shop sớm phá kỷ lục giao nhầm, năm lần rồi, cố lên.",negative,mỉa mai,negative,negative,negative
+Hóa ra năm sao là đếm số sao nhìn thấy qua lỗ thủng trên mái.,negative,mỉa mai,negative,negative,negative
+"Đi cưới mà tưởng đi thi chịu đói, mười hai giờ trưa chưa thấy đĩa lạc.",negative,mỉa mai,neutral,positive,positive
+"Nhân viên tư vấn giỏi thật, tư vấn một hồi mình bỏ ý định mua luôn.",negative,mỉa mai,neutral,positive,positive
+Cái nắp chai này thử thách bản lĩnh đàn ông ghê.,negative,mỉa mai,positive,positive,positive
+Tính ghé năm phút thôi mà ngồi tới lúc quán tắt đèn mới chịu về.,positive,khen thật,negative,positive,positive
+Mua cho mình mà giờ phải chia lịch với vợ mới được dùng.,positive,khen thật,neutral,negative,negative
+"Hồi đầu chê bé, xài rồi mới thấy vừa khít cái bếp nhà mình.",positive,khen thật,positive,positive,positive
+"Tưởng đồ rẻ tiền dùng tạm, ai ngờ ba cái Tết rồi vẫn ngon ơ.",positive,khen thật,negative,positive,positive
+Con bé khó tính nhất nhà mà cũng gật gù xin thêm bát nữa.,positive,khen thật,positive,positive,positive
+Mưa tầm tã mà anh giao hàng vẫn bọc hai lớp nilon cho khỏi ướt.,positive,khen thật,positive,positive,positive
+Khổ nỗi ngon quá nên cái bụng nó to ra.,positive,khen thật,positive,negative,negative
+Đóng trang cuối mà mình còn ngẩn người tới tối.,positive,khen thật,negative,positive,positive
+"Trả giá cho vui, ai ngờ cô bán hàng bớt thật, còn dúi thêm nắm rau thơm.",positive,khen thật,negative,positive,positive
+Đêm đầu nằm nệm này chồng mình quên cả đặt báo thức.,positive,khen thật,positive,positive,positive
+Bà cụ bán xôi thấy mình học sinh nên chỉ lấy nửa tiền.,positive,khen ngầm,negative,positive,positive
+Chủ nhật nào ghé cũng phải đợi có người đứng lên mới có chỗ ngồi.,positive,khen ngầm,neutral,negative,negative
+Bố vợ dùng thử một hôm rồi dặn mua luôn cho ông một cái.,positive,khen ngầm,positive,positive,positive
+Khuy áo dự phòng được khâu sẵn bên trong vạt.,positive,khen ngầm,positive,positive,positive
+Đưa hai đứa nhỏ theo mà cô phụ quán trông giúp cho mẹ ăn.,positive,khen ngầm,positive,positive,positive
+Tắt máy lạnh rồi mà căn phòng vẫn mát tới sáng.,positive,khen ngầm,positive,positive,positive
+Nghỉ dạy bốn năm rồi mà lứa học trò cũ vẫn rủ nhau về thăm thầy.,positive,khen ngầm,positive,positive,positive
+Sữa để ngoài quên cất mà tối uống vẫn không sao.,positive,khen ngầm,positive,positive,positive
+"Mình gõ sai địa chỉ mà họ vẫn chuyển lại giúp, không thu phí.",positive,khen ngầm,neutral,positive,positive
+Xem tới tập cuối rồi lại mở từ tập một.,positive,khen ngầm,negative,negative,negative
+"Cháu mình đeo cái cặp này đi học, chẳng còn kêu mỏi vai.",positive,khen ngầm,neutral,positive,positive
+"Ở trọ đây sáu năm, ra trường rồi vẫn chưa muốn chuyển.",positive,khen ngầm,positive,positive,positive
+Một thìa thôi mà cả nồi canh dậy mùi.,positive,khen ngầm,neutral,positive,positive
+Mẹ mình không biết chữ mà tự gọi video được cho cháu.,positive,khen ngầm,positive,positive,positive
+Sáng ra thấy túi quà treo ở cửa kèm mẩu giấy xin lỗi vì đêm qua ồn.,positive,khen ngầm,negative,positive,positive
+Vừa đăng bán được nửa ngày đã có người tới đặt cọc.,positive,khen ngầm,positive,positive,positive
+"Mặc một buổi, cổ đỏ rần lên thành vệt.",negative,chê ngầm,negative,negative,negative
+"Bấm gọi nhân viên bốn lần, lần nào cũng có người gật đầu rồi đi mất.",negative,chê ngầm,negative,negative,negative
+Khăn trải giường có hai sợi tóc dài.,negative,chê ngầm,negative,neutral,neutral
+"Ghế mới ngồi hôm trước, hôm sau phải kê cục gạch.",negative,chê ngầm,negative,negative,negative
+"Tới quầy thì được chỉ sang quầy khác, sang quầy khác lại bị chỉ về.",negative,chê ngầm,negative,negative,negative
+Cả đám ăn xong nhìn nhau rồi rủ đi kiếm bát mì.,negative,chê ngầm,negative,negative,negative
+Suốt dọc đường bác tài cứ cúi xuống bấm điện thoại.,negative,chê ngầm,negative,negative,negative
+Mở hộp ra thấy có vân tay với vết trầy sẵn.,negative,chê ngầm,negative,negative,negative
+Con bé về lớp mới được một tuần thì nằng nặc đòi nghỉ.,negative,chê ngầm,negative,negative,negative
+Bảng ghi tám chục mà lúc trả tiền thành trăm hai.,negative,chê ngầm,negative,negative,negative
+Vừa ký hợp đồng thuê xong thì chủ đăng tin bán nhà.,negative,chê ngầm,negative,negative,negative
+"Ở được hai hôm mà điện thoại, máy tính lúc nào cũng đỏ vạch pin vì ổ cắm lỏng.",negative,chê ngầm,negative,negative,negative
+Phải đứng nép vào tường mới mở được cửa nhà vệ sinh.,negative,chê ngầm,negative,negative,negative
+Cắn miếng đầu đã phải nhè ra giấy.,negative,chê ngầm,negative,negative,negative
+Người ngồi sau gác chân lên thành ghế mình suốt buổi mà chẳng ai nhắc.,negative,chê ngầm,negative,positive,positive
+Rút tiền ra thì máy nuốt luôn cái thẻ.,negative,chê ngầm,negative,negative,negative
+"Bếp có hai lò, lò bên trái dùng ga.",neutral,kể sự việc,neutral,neutral,neutral
+"Mình đặt cỡ L, bạn cùng phòng đặt cỡ M.",neutral,kể sự việc,neutral,neutral,neutral
+"Lớp học buổi tối, mỗi tuần ba hôm.",neutral,kể sự việc,neutral,neutral,neutral
+Từ nhà mình ra bến xe chừng hai cây số.,neutral,kể sự việc,neutral,neutral,neutral
+Gói này gồm bữa sáng và xe đưa ra ga.,neutral,kể sự việc,neutral,neutral,neutral
+"Anh trai mình làm bên xây dựng, chị dâu dạy tiểu học.",neutral,kể sự việc,neutral,neutral,neutral
+Đơn này mình trả bằng ví điện tử.,neutral,kể sự việc,neutral,neutral,neutral
+Triển lãm kéo dài tới hết tháng ba.,neutral,kể sự việc,neutral,neutral,neutral
+Điện thoại mình để ngôn ngữ tiếng Anh.,neutral,kể sự việc,neutral,neutral,neutral
+"Trưa nay cơ quan có họp, chiều mới về.",neutral,kể sự việc,neutral,neutral,neutral
+"Quạt có ba nấc, kèm điều khiển.",neutral,kể sự việc,neutral,neutral,neutral
+Hai chị em sinh cách nhau bốn tuổi.,neutral,kể sự việc,neutral,neutral,neutral
+"Bài hát này phát hành năm ngoái, dài bốn phút.",neutral,kể sự việc,neutral,neutral,neutral
+"Xe đỗ ở cổng số hai, biển màu vàng.",neutral,kể sự việc,neutral,neutral,neutral
+Giao trễ một hôm nhưng hàng đúng ý từng chi tiết.,positive,hai vế,negative,positive,positive
+"Nước dùng hơi mặn mà thịt bò tươi, lần sau dặn quán nhạt đi là chuẩn.",positive,hai vế,neutral,positive,positive
+"Máy to và nặng, đổi lại chơi game cả ngày không giật.",positive,hai vế,positive,positive,positive
+Leo dốc mỏi rã chân nhưng lên tới đỉnh thì quên hết mệt.,positive,hai vế,neutral,positive,positive
+"Truyện mở đầu lê thê, qua chương ba là không dứt ra được.",positive,hai vế,negative,positive,negative
+"Phòng không có thang máy, được cái chủ nhà xách đồ giúp tận nơi.",positive,hai vế,neutral,positive,positive
+"Nhìn thì sang, sờ vào mới biết toàn nhựa mỏng.",negative,hai vế,negative,negative,negative
+Chủ quán vui tính nhưng đồ ăn thì hôm sống hôm khê.,negative,hai vế,negative,negative,negative
+"Giá mềm thật, đổi lại dùng tới tuần thứ hai là bong hết lớp sơn.",negative,hai vế,negative,negative,negative
+"Vị trí đẹp, tiếc là nhà vệ sinh bốc mùi ra tận sảnh.",negative,hai vế,negative,negative,negative
+"Lúc mua ngọt xớt, lúc cần đổi thì không ai nghe máy.",negative,hai vế,negative,negative,negative
+"Ảnh chụp ban ngày nét, tối đến là nhòe nhoẹt.",negative,hai vế,positive,negative,negative
+Mình vừa ký được hợp đồng đầu tiên trong đời.,positive,khen ngầm,neutral,positive,positive
+Hôm nay con gái mình được cô giáo gọi lên bảng khen trước lớp.,positive,khen ngầm,positive,positive,positive
+"Đứa bạn ở xa về, hai đứa ngồi nói chuyện tới sáng.",positive,khen ngầm,positive,positive,positive
+Vườn rau sau nhà năm nay lên xanh mướt.,positive,khen ngầm,positive,positive,positive
+Sáng nay ngủ dậy thấy hết sốt.,positive,khen ngầm,positive,positive,positive
+Được bạn cùng phòng nấu cho bát cháo lúc ốm.,positive,khen ngầm,neutral,positive,positive
+Bố mình cai được thuốc lá ba tháng rồi.,positive,khen ngầm,positive,positive,positive
+Vợ chồng mình vừa trả xong khoản vay mua nhà.,positive,khen ngầm,neutral,positive,positive
+Mẹ gọi điện báo lúa năm nay trúng mùa.,positive,khen ngầm,positive,positive,positive
+Tháng này để dành được gấp đôi tháng trước.,positive,khen ngầm,positive,positive,positive
+Thằng em mình đậu vào trường chuyên của tỉnh.,positive,khen ngầm,neutral,positive,neutral
+Lần đầu tiên nấu phở mà cả nhà ăn sạch nồi.,positive,khen ngầm,positive,positive,positive
+"Thằng út ho suốt đêm, chẳng ai chợp mắt được.",negative,chê ngầm,negative,negative,negative
+"Mưa lớn, nước tràn vào nhà tới đầu gối.",negative,chê ngầm,positive,negative,negative
+Sáng ra dắt xe thì thấy thủng cả hai lốp.,negative,chê ngầm,negative,negative,negative
+Bị chuyển sang ca đêm mà không ai báo trước.,negative,chê ngầm,negative,negative,negative
+Áo trắng giặt chung bị lem màu hết.,negative,chê ngầm,negative,negative,negative
+Con chó nhà mình bị xe đụng hôm qua.,negative,chê ngầm,negative,neutral,negative
+Đường trước nhà đào lên rồi để đó nửa năm.,negative,chê ngầm,negative,positive,negative
+Mình vừa bị mất việc tuần trước.,negative,chê ngầm,negative,negative,negative
+Chuyến bay bị hủy vào phút chót.,negative,chê ngầm,negative,neutral,neutral
+Học cả tháng mà vào phòng thi quên sạch.,negative,chê ngầm,negative,negative,negative
+Bị khách bùng bốn mươi suất cơm trưa.,negative,chê ngầm,negative,negative,negative
+Bạn thân mượn tiền rồi chặn số mình.,negative,chê ngầm,negative,negative,negative
+"Tiệm mở cửa từ bảy giờ, chủ nhật nghỉ.",neutral,kể sự việc,neutral,neutral,neutral
+Sạc đầy thì đèn chuyển sang màu xanh.,neutral,kể sự việc,negative,negative,negative
+"Shop gửi hàng qua bưu điện, ba ngày sau mình nhận.",neutral,kể sự việc,negative,neutral,neutral
+Cuối tháng mình về ngoại dự đám giỗ.,neutral,kể sự việc,neutral,neutral,neutral
+Mình mua cái này để tặng sinh nhật bạn.,neutral,kể sự việc,neutral,neutral,neutral
+Nhà mình ở gần bưu điện huyện.,neutral,kể sự việc,neutral,neutral,neutral
+Thứ hai tuần sau lớp học chuyển sang phòng B203.,neutral,kể sự việc,neutral,neutral,neutral
+Mình đổi sang gói cước tháng này.,neutral,kể sự việc,neutral,neutral,neutral
+Mình đang phân vân giữa màu xanh và màu xám.,neutral,kể sự việc,neutral,neutral,neutral
+"Chung cư có ba tòa, mỗi tòa hai mươi tầng.",neutral,kể sự việc,neutral,neutral,neutral
+Bé uống không kêu đắng.,positive,khen ngầm,positive,positive,positive
+Từ ngày đổi mạng hiếm khi bị rớt cuộc gọi.,positive,khen ngầm,negative,positive,positive
+Tiền điện tháng này không tăng dù bật máy lạnh suốt.,positive,khen ngầm,positive,positive,positive
+Giày mới mà đi không đau chân.,positive,khen ngầm,positive,positive,positive
+Chưa thấy ai phàn nàn gì về quán này.,positive,khen ngầm,positive,positive,positive
+Bớt hẳn mùi ẩm mốc trong tủ.,positive,khen ngầm,negative,negative,negative
+Máy chạy cả ngày mà không nóng.,positive,khen ngầm,positive,positive,positive
+Không hề chật như mình tưởng.,positive,khen ngầm,positive,positive,positive
+Đợi hơn tiếng đồng hồ mới có món.,negative,chê ngầm,negative,negative,negative
+Màu ngoài đời không giống ảnh lắm.,negative,chê ngầm,negative,negative,negative
+Bài giảng không dễ theo chút nào.,negative,chê ngầm,negative,negative,negative
+"Ăn cũng được, có điều hơi ít thịt.",negative,chê ngầm,negative,neutral,neutral
+Vải không dày như quảng cáo.,negative,chê ngầm,positive,negative,negative
+Nghe giới thiệu thì hay mà dùng chẳng thấy khác gì.,negative,chê ngầm,negative,negative,negative
+Máy này nghe nhạc thì thiếu tiếng trầm.,negative,chê ngầm,negative,negative,negative
+Lần sau chắc mình không ghé nữa.,negative,chê ngầm,neutral,negative,negative
+"Trà đậm, ghế êm, ngồi cả buổi không ai đuổi.",positive,hai vế,positive,positive,positive
+Hơi xa trung tâm nhưng bù lại rất yên tĩnh.,positive,hai vế,positive,positive,positive
+Cô chủ ít nói nhưng món nào cũng làm kỹ.,positive,hai vế,neutral,positive,positive
+Đắt thật nhưng xứng đáng từng đồng.,positive,hai vế,neutral,positive,positive

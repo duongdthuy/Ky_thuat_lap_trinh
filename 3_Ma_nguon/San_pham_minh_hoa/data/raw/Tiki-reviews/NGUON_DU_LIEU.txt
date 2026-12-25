@@ -1,0 +1,7 @@
+Danh gia san pham tren Tiki (78.018 danh gia co noi dung, kem so sao 1-5)
+Nhom hang: dien thoai - may tinh bang, laptop - linh kien, phu kien thoi trang, thiet bi so - phu kien.
+Nhan YEU (suy tu so sao): 1-2 sao -> tieu cuc, 3 sao -> trung tinh, 4-5 sao -> tich cuc.
+Bo cot tieu de vi Tiki sinh tieu de tu dong theo so sao ("Cuc ki hai long"...).
+Chia train/dev/test theo ma san pham (bam ma, 90/5/5) de cung san pham khong nam o hai tap.
+Nguon tai: https://github.com/ManTD2003/Data-Science-Project (tiki/data/*.csv), du lieu thu thap cong khai.
+Dieu khoan: noi dung do nguoi dung viet, chi dung cho muc dich hoc tap, nghien cuu.

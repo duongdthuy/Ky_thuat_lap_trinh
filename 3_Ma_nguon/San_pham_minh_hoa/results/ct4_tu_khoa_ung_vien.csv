@@ -1,0 +1,121 @@
+﻿n-gram,z,tích cực,tiêu cực,nghieng
+rất,36.85,2644,588,tích cực
+tình,27.13,1290,134,tích cực
+nhiệt,23.95,1136,54,tích cực
+nhân,20.19,714,83,tích cực
+nhân viên,19.55,686,55,tích cực
+viên,17.19,1606,943,tích cực
+trâu,16.86,498,60,tích cực
+khá,15.65,647,231,tích cực
+mọi,15.46,441,81,tích cực
+dễ,14.69,484,140,tích cực
+phẩm,14.23,511,173,tích cực
+xài,14.09,793,395,tích cực
+chung,14.07,461,141,tích cực
+tận,14.05,351,31,tích cực
+sản,14.02,504,174,tích cực
+vụ,13.9,340,45,tích cực
+sản phẩm,13.71,479,164,tích cực
+game,13.7,1001,582,tích cực
+nói chung,13.32,398,115,tích cực
+tâm,12.86,349,91,tích cực
+giá,12.75,562,254,tích cực
+thứ,12.17,316,84,tích cực
+thế giới di,12.07,279,58,tích cực
+hài,12.06,334,100,tích cực
+giới di,12.04,279,59,tích cực
+giới di động,12.04,279,59,tích cực
+thế giới,11.96,284,65,tích cực
+giới,11.66,298,83,tích cực
+mọi thứ,11.53,255,14,tích cực
+di động,11.46,281,75,tích cực
+vời,11.13,339,5,tích cực
+đều,11.1,267,73,tích cực
+tư,11.01,226,43,tích cực
+và,10.98,1273,945,tích cực
+phục vụ,10.93,212,19,tích cực
+dùng,10.8,703,431,tích cực
+tư vấn,10.79,204,24,tích cực
+di,10.75,284,93,tích cực
+lòng,10.73,329,127,tích cực
+phục,10.59,224,52,tích cực
+dạy,10.35,769,505,tích cực
+chơi game,10.32,655,405,tích cực
+chơi,10.16,892,624,tích cực
+kế,10.07,200,45,tích cực
+cấu hình,10.04,246,80,tích cực
+thiết kế,9.98,190,39,tích cực
+cấu,9.78,254,91,tích cực
+rất nhiệt,9.69,280,3,tích cực
+rất nhiệt tình,9.63,275,3,tích cực
+hàng,9.6,289,121,tích cực
+vấn,9.58,270,107,tích cực
+rất tốt,9.58,351,1,tích cực
+rất ổn,9.55,304,2,tích cực
+tầm giá,9.46,157,19,tích cực
+siêu,9.44,157,21,tích cực
+tầm,9.4,264,106,tích cực
+dạy rất,9.33,174,8,tích cực
+khỏi,9.29,159,29,tích cực
+vẻ,9.23,162,33,tích cực
+cực,9.19,291,131,tích cực
+không,-23.65,1330,3415,tiêu cực
+bị,-22.11,244,1359,tiêu cực
+hơi,-19.14,99,891,tiêu cực
+lúc,-14.11,81,523,tiêu cực
+cần,-13.41,87,496,tiêu cực
+chưa,-12.72,147,573,tiêu cực
+nên,-12.69,285,819,tiêu cực
+khi,-12.55,269,784,tiêu cực
+tự,-11.55,47,339,tiêu cực
+được,-11.52,818,1606,tiêu cực
+vọng,-11.06,30,295,tiêu cực
+thất,-10.96,25,288,tiêu cực
+thực hành,-10.86,69,347,tiêu cực
+tụt,-10.46,28,265,tiêu cực
+không được,-10.1,7,301,tiêu cực
+mất,-10.0,53,284,tiêu cực
+ứng,-9.88,177,504,tiêu cực
+hành,-9.83,141,439,tiêu cực
+lên,-9.81,154,461,tiêu cực
+nó,-9.76,137,429,tiêu cực
+môn,-9.58,110,374,tiêu cực
+ra,-9.37,198,520,tiêu cực
+tắt,-9.28,12,212,tiêu cực
+vào,-9.14,146,422,tiêu cực
+cảm ứng,-9.01,66,273,tiêu cực
+hơn,-8.9,438,883,tiêu cực
+phần,-8.54,77,278,tiêu cực
+phòng,-8.46,26,183,tiêu cực
+cứ,-8.37,49,221,tiêu cực
+thì,-8.17,940,1574,tiêu cực
+bị đơ,-8.12,13,158,tiêu cực
+nguồn,-7.84,8,153,tiêu cực
+thực,-7.8,231,514,tiêu cực
+bắt,-7.76,116,323,tiêu cực
+màn hình,-7.65,285,593,tiêu cực
+num mà,-7.65,28,161,tiêu cực
+học,-7.52,437,817,tiêu cực
+màn,-7.38,324,642,tiêu cực
+làm,-7.37,210,465,tiêu cực
+đôi,-7.36,20,139,tiêu cực
+lại,-7.22,351,676,tiêu cực
+thời gian,-7.22,60,208,tiêu cực
+đứng,-7.2,17,130,tiêu cực
+wifi,-7.18,106,288,tiêu cực
+môn học,-7.15,79,240,tiêu cực
+mở,-7.11,70,223,tiêu cực
+thi,-7.08,42,171,tiêu cực
+gian,-7.06,68,218,tiêu cực
+hay bị,-7.0,2,171,tiêu cực
+bằng,-6.98,67,214,tiêu cực
+cáo,-6.95,9,116,tiêu cực
+quá tệ,-6.89,2,164,tiêu cực
+lý thuyết,-6.83,32,146,tiêu cực
+số,-6.8,53,184,tiêu cực
+mạng,-6.79,62,200,tiêu cực
+đang,-6.76,63,201,tiêu cực
+tuột,-6.76,27,135,tiêu cực
+lớp,-6.76,117,294,tiêu cực
+phải,-6.68,205,433,tiêu cực
+nhiều hơn,-6.65,16,113,tiêu cực

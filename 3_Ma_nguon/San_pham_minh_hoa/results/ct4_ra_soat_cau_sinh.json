@@ -1,0 +1,386 @@
+{
+ "Tệp ví dụ tách ý": {
+  "checked": 17137,
+  "conflicts": 0,
+  "agree": 1.0,
+  "by_method": {
+   "phu_dinh": {
+    "conflicts": 0,
+    "checked": 1961
+   },
+   "ngu_canh": {
+    "conflicts": 0,
+    "checked": 8942
+   },
+   "trai_nghia": {
+    "conflicts": 0,
+    "checked": 1095
+   },
+   "dien_dat": {
+    "conflicts": 0,
+    "checked": 728
+   },
+   "dong_nghia": {
+    "conflicts": 0,
+    "checked": 1824
+   },
+   "ghep_y": {
+    "conflicts": 0,
+    "checked": 1218
+   },
+   "bo_tu_khoa": {
+    "conflicts": 0,
+    "checked": 847
+   },
+   "muc_do": {
+    "conflicts": 0,
+    "checked": 522
+   }
+  },
+  "examples": [],
+  "ideas": 110,
+  "generated": 20000,
+  "space": 4181360,
+  "by_label": {
+   "negative": 8195,
+   "neutral": 3829,
+   "positive": 7976
+  }
+ },
+ "Tệp ví dụ khuôn đơn giản": {
+  "checked": 16270,
+  "conflicts": 1,
+  "agree": 0.999938537185003,
+  "by_method": {
+   "ngu_canh": {
+    "conflicts": 0,
+    "checked": 6731
+   },
+   "muc_do": {
+    "conflicts": 0,
+    "checked": 1170
+   },
+   "dong_nghia": {
+    "conflicts": 0,
+    "checked": 5201
+   },
+   "dien_dat": {
+    "conflicts": 0,
+    "checked": 1581
+   },
+   "ghep_y": {
+    "conflicts": 1,
+    "checked": 1587
+   }
+  },
+  "examples": [
+   {
+    "text": "Bộ phận một cửa làm việc từ thứ hai đến thứ sáu và gói cước mới có 4GB dữ liệu mỗi ngày",
+    "label": "neutral",
+    "method": "ghep_y",
+    "from": "Bộ phận một cửa làm việc từ thứ hai đến thứ sáu + Gói cước mới có 4GB dữ liệu mỗi ngày",
+    "keywords": [
+     "từ thứ hai đến thứ sáu và gói cước mới có (negative)"
+    ]
+   }
+  ],
+  "ideas": 78,
+  "generated": 20000,
+  "space": 388951422,
+  "by_label": {
+   "negative": 6970,
+   "neutral": 5518,
+   "positive": 7512
+  }
+ },
+ "Bộ rà soát nhãn (ý tách tự động)": {
+  "checked": 17558,
+  "conflicts": 26,
+  "agree": 0.9985191935300148,
+  "by_method": {
+   "ngu_canh": {
+    "conflicts": 0,
+    "checked": 7361
+   },
+   "phu_dinh": {
+    "conflicts": 26,
+    "checked": 1938
+   },
+   "trai_nghia": {
+    "conflicts": 0,
+    "checked": 1405
+   },
+   "dong_nghia": {
+    "conflicts": 0,
+    "checked": 2123
+   },
+   "muc_do": {
+    "conflicts": 0,
+    "checked": 869
+   },
+   "dien_dat": {
+    "conflicts": 0,
+    "checked": 1525
+   },
+   "ghep_y": {
+    "conflicts": 0,
+    "checked": 1879
+   },
+   "bo_tu_khoa": {
+    "conflicts": 0,
+    "checked": 458
+   }
+  },
+  "examples": [
+   {
+    "text": "Mình phải nói là các món không có tóc",
+    "label": "positive",
+    "method": "phu_dinh",
+    "from": "đồ ăn có tóc",
+    "keywords": [
+     "không có … (negative)"
+    ]
+   },
+   {
+    "text": "Loa chẳng to rõ ạ",
+    "label": "negative",
+    "method": "phu_dinh",
+    "from": "Loa to,",
+    "keywords": [
+     "rõ (positive)"
+    ]
+   },
+   {
+    "text": "Mình thấy âm thanh không hề to rõ đấy",
+    "label": "negative",
+    "method": "phu_dinh",
+    "from": "âm thanh rõ,",
+    "keywords": [
+     "rõ (positive)"
+    ]
+   },
+   {
+    "text": "Cá nhân mình thấy đồ ăn chẳng có tóc thật sự",
+    "label": "positive",
+    "method": "phu_dinh",
+    "from": "đồ ăn có tóc",
+    "keywords": [
+     "chẳng có … (negative)"
+    ]
+   },
+   {
+    "text": "Món ăn không có tóc",
+    "label": "positive",
+    "method": "phu_dinh",
+    "from": "đồ ăn có tóc",
+    "keywords": [
+     "không có … (negative)"
+    ]
+   },
+   {
+    "text": "Theo cảm nhận của mình thì thức ăn không có tóc",
+    "label": "positive",
+    "method": "phu_dinh",
+    "from": "đồ ăn có tóc",
+    "keywords": [
+     "không có … (negative)"
+    ]
+   },
+   {
+    "text": "Nói thật là đồ ăn chẳng có tóc đó",
+    "label": "positive",
+    "method": "phu_dinh",
+    "from": "đồ ăn có tóc",
+    "keywords": [
+     "chẳng có … (negative)"
+    ]
+   },
+   {
+    "text": "Nói chung thì không giao sai màu",
+    "label": "positive",
+    "method": "phu_dinh",
+    "from": "Giao sai màu,",
+    "keywords": [
+     "không giao (negative)",
+     "sai màu (negative)"
+    ]
+   },
+   {
+    "text": "Giày không đi êm chân thật",
+    "label": "negative",
+    "method": "phu_dinh",
+    "from": "Giày đi êm chân,",
+    "keywords": [
+     "đi êm (negative)",
+     "chân thật (positive)"
+    ]
+   },
+   {
+    "text": "Thật lòng mà nói đồ ăn chẳng có tóc nha",
+    "label": "positive",
+    "method": "phu_dinh",
+    "from": "đồ ăn có tóc",
+    "keywords": [
+     "chẳng có … (negative)"
+    ]
+   },
+   {
+    "text": "Đồ ăn chẳng có tóc mọi người ạ",
+    "label": "positive",
+    "method": "phu_dinh",
+    "from": "đồ ăn có tóc",
+    "keywords": [
+     "chẳng có … (negative)"
+    ]
+   },
+   {
+    "text": "Đồ ăn chẳng có tóc",
+    "label": "positive",
+    "method": "phu_dinh",
+    "from": "đồ ăn có tóc",
+    "keywords": [
+     "chẳng có … (negative)"
+    ]
+   },
+   {
+    "text": "Thật lòng mà nói không giao sai màu",
+    "label": "positive",
+    "method": "phu_dinh",
+    "from": "Giao sai màu,",
+    "keywords": [
+     "không giao (negative)",
+     "sai màu (negative)"
+    ]
+   },
+   {
+    "text": "Các món không có tóc ấy",
+    "label": "positive",
+    "method": "phu_dinh",
+    "from": "đồ ăn có tóc",
+    "keywords": [
+     "không có … (negative)"
+    ]
+   },
+   {
+    "text": "Không giao sai màu",
+    "label": "positive",
+    "method": "phu_dinh",
+    "from": "Giao sai màu,",
+    "keywords": [
+     "không giao (negative)",
+     "sai màu (negative)"
+    ]
+   },
+   {
+    "text": "Nói thẳng ra là đồ ăn chẳng có tóc",
+    "label": "positive",
+    "method": "phu_dinh",
+    "from": "đồ ăn có tóc",
+    "keywords": [
+     "chẳng có … (negative)"
+    ]
+   },
+   {
+    "text": "Tóm lại là đồ ăn không có tóc",
+    "label": "positive",
+    "method": "phu_dinh",
+    "from": "đồ ăn có tóc",
+    "keywords": [
+     "không có … (negative)"
+    ]
+   },
+   {
+    "text": "Các món chẳng có tóc",
+    "label": "positive",
+    "method": "phu_dinh",
+    "from": "đồ ăn có tóc",
+    "keywords": [
+     "chẳng có … (negative)"
+    ]
+   },
+   {
+    "text": "Thật ra đồ ăn chẳng có tóc đấy",
+    "label": "positive",
+    "method": "phu_dinh",
+    "from": "đồ ăn có tóc",
+    "keywords": [
+     "chẳng có … (negative)"
+    ]
+   },
+   {
+    "text": "Loa không to rõ",
+    "label": "negative",
+    "method": "phu_dinh",
+    "from": "Loa to,",
+    "keywords": [
+     "rõ (positive)"
+    ]
+   },
+   {
+    "text": "Không giao sai màu đó",
+    "label": "positive",
+    "method": "phu_dinh",
+    "from": "Giao sai màu,",
+    "keywords": [
+     "không giao (negative)",
+     "sai màu (negative)"
+    ]
+   },
+   {
+    "text": "Mình phải nói là không giao sai màu",
+    "label": "positive",
+    "method": "phu_dinh",
+    "from": "Giao sai màu,",
+    "keywords": [
+     "không giao (negative)",
+     "sai màu (negative)"
+    ]
+   },
+   {
+    "text": "Phải công nhận là không giao sai màu",
+    "label": "positive",
+    "method": "phu_dinh",
+    "from": "Giao sai màu,",
+    "keywords": [
+     "không giao (negative)",
+     "sai màu (negative)"
+    ]
+   },
+   {
+    "text": "Nói thẳng ra là đồ ăn không có tóc thật sự",
+    "label": "positive",
+    "method": "phu_dinh",
+    "from": "đồ ăn có tóc",
+    "keywords": [
+     "không có … (negative)"
+    ]
+   },
+   {
+    "text": "Nói chung thì đồ ăn không có tóc thật",
+    "label": "positive",
+    "method": "phu_dinh",
+    "from": "đồ ăn có tóc",
+    "keywords": [
+     "không có … (negative)"
+    ]
+   },
+   {
+    "text": "Nói chung thì đồ ăn chẳng có tóc đó",
+    "label": "positive",
+    "method": "phu_dinh",
+    "from": "đồ ăn có tóc",
+    "keywords": [
+     "chẳng có … (negative)"
+    ]
+   }
+  ],
+  "ideas": 273,
+  "generated": 20000,
+  "space": 20690565,
+  "by_label": {
+   "negative": 8734,
+   "neutral": 3159,
+   "positive": 8107
+  }
+ }
+}

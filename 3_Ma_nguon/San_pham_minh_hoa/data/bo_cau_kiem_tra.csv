@@ -1,0 +1,59 @@
+text,label,domain
+Cô ấy xinh,positive,Đời sống
+Bạn này rất là xinh xinh lắm luôn,positive,Đời sống
+Anh ấy đẹp trai và tốt bụng,positive,Đời sống
+Tôi rất vui,positive,Đời sống
+Tôi buồn quá,negative,Đời sống
+Hôm nay trời mưa,neutral,Đời sống
+Tôi đang ở nhà,neutral,Đời sống
+Mai mình đi Đà Lạt,neutral,Đời sống
+Tôi không biết nữa,neutral,Đời sống
+Giao hàng hơi chậm,negative,Mua sắm
+"Shop đóng gói cẩn thận, giao đúng mẫu",positive,Mua sắm
+"Hàng giả, khác hoàn toàn so với hình",negative,Mua sắm
+"sp ok, giao hàng nhanh",positive,Mua sắm
+"hàng kém chất lượng, ko nên mua",negative,Mua sắm
+"Áo mặc vừa, vải mát",positive,Mua sắm
+"Giày đi bị đau chân, form nhỏ",negative,Mua sắm
+Cho mình hỏi shop còn hàng không ạ?,neutral,Mua sắm
+"Mình mua hôm qua, chưa dùng thử",neutral,Mua sắm
+Lần đầu mua ở shop này,neutral,Mua sắm
+"Sản phẩm bình thường, không có gì đặc biệt",neutral,Mua sắm
+Pin tụt nhanh quá,negative,Điện thoại
+"Điện thoại màu đen, bộ nhớ 128GB",neutral,Điện thoại
+"Mạng chập chờn, gọi điện toàn bị rớt",negative,Điện thoại
+"Phim này hay quá, xem mãi không chán",positive,Giải trí
+"Cốt truyện nhàm chán, diễn viên đóng dở",negative,Giải trí
+"Ca sĩ hát hay, sân khấu hoành tráng",positive,Giải trí
+"Âm thanh rè, nghe rất khó chịu",negative,Giải trí
+Đội bóng chơi quá tệ,negative,Giải trí
+"Trận đấu kịch tính, hấp dẫn",positive,Giải trí
+"Phòng khách sạn bẩn, có mùi hôi",negative,Du lịch
+"Nhân viên lễ tân thân thiện, nhiệt tình",positive,Du lịch
+"Khung cảnh thơ mộng, không khí trong lành",positive,Du lịch
+"Wifi mạnh, phòng rộng rãi sạch sẽ",positive,Du lịch
+Giá vé hơi đắt,negative,Du lịch
+Món ăn nguội và mặn quá,negative,Ẩm thực
+"Đồ ăn ngon, giá hợp lý",positive,Ẩm thực
+Chẳng ngon chút nào,negative,Ẩm thực
+Không bao giờ quay lại quán này nữa,negative,Ẩm thực
+Chắc chắn sẽ quay lại lần nữa,positive,Ẩm thực
+"Bài giảng dễ hiểu, thầy dạy nhiệt tình",positive,Giáo dục
+"Cô giáo giảng nhanh quá, em không theo kịp",negative,Giáo dục
+"Khóa học có 20 buổi, học vào tối thứ 3",neutral,Giáo dục
+"Sách in đẹp, nội dung bổ ích",positive,Giáo dục
+"Sách bị rách bìa, giao thiếu trang",negative,Giáo dục
+"Ứng dụng hay bị treo, đăng nhập mãi không được",negative,Công nghệ
+"Giao diện ứng dụng đẹp, dễ sử dụng",positive,Công nghệ
+"Ngân hàng xử lý hồ sơ rất chậm, phải chờ cả buổi",negative,Dịch vụ
+"Chuyển tiền nhanh, không mất phí",positive,Dịch vụ
+"Bác sĩ khám kỹ, tư vấn tận tình",positive,Dịch vụ
+"Bệnh viện đông, chờ đợi lâu, nhân viên cáu gắt",negative,Dịch vụ
+"Tài xế chạy ẩu, xe bẩn",negative,Dịch vụ
+"Tài xế lịch sự, đến đón đúng giờ",positive,Dịch vụ
+Không hài lòng với dịch vụ,negative,Dịch vụ
+Đường kẹt xe kinh khủng,negative,Đời sống
+Thất vọng tràn trề,negative,Đời sống
+Tuyệt vời ông mặt trời,positive,Đời sống
+"dich vu tot, nhan vien de thuong",positive,Không dấu
+"that vong, hang loi",negative,Không dấu

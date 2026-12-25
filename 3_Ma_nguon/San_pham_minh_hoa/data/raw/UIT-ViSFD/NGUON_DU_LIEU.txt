@@ -1,0 +1,7 @@
+UIT-ViSFD - Vietnamese Smartphone Feedback Dataset (11.122 binh luan)
+Nguon: https://github.com/LuongPhan/UIT-ViSFD (tep UIT-ViSFD.zip, giu nguyen Train/Dev/Test)
+Trich dan: L. L. Phan et al., "SA2SL: From Aspect-Based Sentiment Analysis to Social
+Listening System for Business Intelligence," in Knowledge Science, Engineering and
+Management (KSEM 2021), LNCS vol. 12816, Springer, 2021, pp. 647-658.
+Dieu khoan: nhom tac gia cong bo du lieu de su dung tu do cho muc dich nghien cuu;
+su dung thuong mai can lien he tac gia.

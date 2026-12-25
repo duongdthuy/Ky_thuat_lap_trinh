@@ -1,0 +1,5 @@
+Danh gia san pham tren Dien May Xanh (33.078 danh gia co noi dung, kem so sao 1-5, 51 nhom hang gia dung - dien may)
+Nhan YEU (suy tu so sao): 1-2 sao -> tieu cuc, 3 sao -> trung tinh, 4-5 sao -> tich cuc.
+Chia train/dev/test theo ma san pham trong tung nhom hang (90/5/5).
+Nguon tai: https://github.com/ManTD2003/Data-Science-Project (dienmayxanh/data/*/reviews.csv), du lieu thu thap cong khai.
+Dieu khoan: noi dung do nguoi dung viet, chi dung cho muc dich hoc tap, nghien cuu.

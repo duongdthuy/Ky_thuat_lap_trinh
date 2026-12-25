@@ -1,0 +1,71 @@
+text,label
+giao hàng hơi chậm,negative
+shop giao hàng hơi lâu,negative
+pin hơi yếu,negative
+máy hơi nóng khi chơi game,negative
+phòng hơi nhỏ,negative
+đồ ăn hơi mặn,negative
+giá hơi cao so với chất lượng,negative
+nhân viên phục vụ hơi chậm,negative
+wifi khách sạn hơi yếu,negative
+âm thanh loa hơi rè,negative
+đóng gói sơ sài,negative
+hàng giao thiếu phụ kiện,negative
+camera chụp tối bị nhiễu,negative
+màn hình bị ám vàng,negative
+thầy giảng nhanh quá khó theo kịp,negative
+bài tập về nhà quá nhiều,negative
+đoạn giữa phim hơi lê thê,negative
+chỗ đậu xe chật chội,negative
+lễ tân không thân thiện,negative
+vệ sinh phòng chưa sạch,negative
+cơm hơi khô,negative
+trả lời tin nhắn rất chậm,negative
+chất vải mỏng hơn mình nghĩ,negative
+size áo hơi rộng,negative
+vỏ hộp bị móp,negative
+tai nghe đeo lâu bị đau tai,negative
+app hay bị đơ,negative
+thời gian chờ món khá lâu,negative
+giao hàng nhanh,positive
+pin dùng cả ngày vẫn còn,positive
+máy chạy mượt,positive
+phòng rộng và sạch,positive
+đồ ăn vừa miệng,positive
+giá cả hợp lý,positive
+nhân viên rất dễ thương,positive
+view phòng nhìn ra biển rất đẹp,positive
+âm thanh to và rõ,positive
+đóng gói cẩn thận,positive
+hàng đúng như mô tả,positive
+camera chụp nét,positive
+màn hình hiển thị sắc nét,positive
+cô giảng bài dễ hiểu,positive
+tài liệu học tập đầy đủ,positive
+phim có kết thúc bất ngờ,positive
+chủ quán vui tính,positive
+shop tư vấn nhiệt tình,positive
+chất vải mát mặc thoải mái,positive
+thiết kế sang trọng,positive
+tai nghe đeo êm,positive
+ứng dụng dễ sử dụng,positive
+món tráng miệng ngon tuyệt,positive
+lần sau sẽ ủng hộ tiếp,positive
+mình mua máy này tuần trước,neutral
+máy có hai màu đen và trắng,neutral
+pin dung lượng 5000 mAh,neutral
+mình đặt phòng hai đêm,neutral
+quán mở cửa từ 7 giờ sáng,neutral
+khóa học kéo dài 10 tuần,neutral
+đơn hàng gồm hai sản phẩm,neutral
+mình dùng được ba ngày,neutral
+phim chiếu lúc 9 giờ tối,neutral
+mình đi cùng gia đình,neutral
+hôm nay là ngày thứ hai,neutral
+shop ở quận 3,neutral
+mình gọi một phần cơm gà,neutral
+lớp học có 40 sinh viên,neutral
+mình hỏi giá trước khi mua,neutral
+điện thoại dùng chip snapdragon,neutral
+khách sạn cách biển 200 mét,neutral
+mình nhận hàng lúc chiều,neutral

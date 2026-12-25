@@ -1,0 +1,6 @@
+VLSP 2018 ABSA - danh gia khach san (5.600) va nha hang (4.751), nhan theo khia canh
+Gia tri cot: 0 = khong nhac den, 1 = tich cuc, 2 = tieu cuc, 3 = trung tinh. Nhan tong the suy tu
+da so cuc tinh cac khia canh (giong UIT-ViSFD). Giu nguyen train/dev/test.
+Nguon tai: https://github.com/ds4v/absa-vlsp-2018 (datasets/vlsp2018_hotel, vlsp2018_restaurant).
+Trich dan: N. T. M. Huyen et al., "VLSP Shared Task: Sentiment Analysis," JCC, vol. 34, no. 4, 2018.
+Dieu khoan: du lieu VLSP chi dung cho muc dich nghien cuu.

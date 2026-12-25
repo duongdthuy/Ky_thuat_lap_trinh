@@ -1,0 +1,16 @@
+{
+  "version": "20261223-0530",
+  "base": "5CD-AI/visobert-14gb-corpus",
+  "seeds": 18732,
+  "sentences": 474676,
+  "hours": 4.7,
+  "heads": 12,
+  "parts": [
+    "trong_so_1.npz",
+    "trong_so_2.npz",
+    "trong_so_3.npz",
+    "trong_so_4.npz",
+    "trong_so_5.npz",
+    "trong_so_6.npz"
+  ]
+}

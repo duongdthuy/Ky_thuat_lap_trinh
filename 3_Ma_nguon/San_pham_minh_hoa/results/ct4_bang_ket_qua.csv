@@ -1,0 +1,12 @@
+﻿Nguồn,Lĩnh vực,Nhãn yếu,Số câu test,Một lĩnh vực,Đa lĩnh vực một cấp,Hai cấp (bản trước),Từ khóa + ý,Accuracy
+UIT-ViSFD,Điện thoại,False,2224,73.07,71.64,74.08,74.33,82.1
+UIT-ViSD4SA (vế câu),Điện thoại,False,5763,61.81,78.61,77.27,77.78,86.99
+SA-VLSP2016,Công nghệ,False,508,53.3,68.29,68.94,64.92,64.37
+AIVIVN-2019,Mua sắm trực tuyến,False,1594,81.54,90.84,89.86,90.08,86.57
+VLSP2018-Nhà hàng,Ẩm thực – nhà hàng,False,500,40.98,56.29,56.02,61.65,89.2
+VLSP2018-Khách sạn,Khách sạn – du lịch,False,600,47.33,58.12,62.1,64.45,82.67
+UIT-VSFC,Giáo dục,False,3156,46.94,71.08,72.4,72.37,86.91
+UIT-VSMEC,Mạng xã hội,False,654,42.68,66.59,65.64,64.45,66.82
+Tiki (số sao),Mua sắm trực tuyến,True,3199,46.5,60.09,60.12,59.54,81.28
+Điện Máy Xanh (số sao),Điện máy – gia dụng,True,1101,56.92,68.25,65.38,66.13,77.38
+NTC-SCV,Ẩm thực – nhà hàng,True,9993,70.91,89.0,88.76,87.05,82.95

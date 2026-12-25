@@ -1,0 +1,7 @@
+UIT-VSFC - Vietnamese Students' Feedback Corpus (16.175 cau phan hoi cua sinh vien)
+Linh vuc: giao duc. Nhan: 0 = tieu cuc, 1 = trung tinh, 2 = tich cuc (giu nguyen train/dev/test).
+Nguon tai: https://github.com/minkduck/KG-BERT-Vietnamese-Emotion-Classification (data/vsfc/vsfc.zip),
+ban goc cua nhom UIT-NLP, DH Cong nghe Thong tin - DHQG TP.HCM.
+Trich dan: K. V. Nguyen, V. D. Nguyen, P. X.-V. Nguyen, T. T.-H. Truong, N. L.-T. Nguyen,
+"UIT-VSFC: Vietnamese Students' Feedback Corpus for Sentiment Analysis," KSE 2018, pp. 19-24.
+Dieu khoan: chi dung cho muc dich hoc tap, nghien cuu.

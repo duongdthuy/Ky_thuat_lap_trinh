@@ -1,0 +1,14 @@
+NGUỒN GỐC VÀ GIẤY PHÉP CỦA MẠNG ĐỌC CẢ CÂU
+
+Điểm xuất phát: ViSoBERT - Nam Nguyen, Thang Phan, Duc-Vu Nguyen, Kiet Nguyen,
+"ViSoBERT: A Pre-Trained Language Model for Vietnamese Social Media Text
+Processing", EMNLP 2023 (huggingface.co/uitnlp/visobert), lấy bản đã đọc tiếp
+14 GB bình luận: huggingface.co/5CD-AI/visobert-14gb-corpus.
+
+Thay đổi: thêm hai tầng kết luận (nhãn cả câu, nhãn từng ý), dạy tiếp bằng câu
+khó và bình luận có nhãn (vnsa/context_data.py, vnsa/context_train.py), đổi
+trọng số sang số nguyên 8 bit.
+
+Giấy phép: ViSoBERT phát hành theo GNU AGPL v3 hoặc mới hơn, nên trọng số trong
+thư mục này cũng theo giấy phép đó. Dùng cho học tập, nghiên cứu; khi dùng lại
+phải ghi nguồn bài báo ViSoBERT.

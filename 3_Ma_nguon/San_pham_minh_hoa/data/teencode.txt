@@ -1,0 +1,85 @@
+# Từ điển teencode / viết tắt thường gặp trong bình luận tiếng Việt.
+# Định dạng: <viết tắt><TAB><dạng chuẩn>. Dòng bắt đầu bằng # là chú thích.
+# Chỉ đưa vào các dạng ít nhập nhằng; tra cứu không phân biệt hoa thường.
+ko	không
+k	không
+kg	không
+kh	không
+khg	không
+kô	không
+hok	không
+hông	không
+khum	không
+k0	không
+dc	được
+đc	được
+dk	được
+đk	được
+duoc	được
+dt	điện thoại
+đt	điện thoại
+đth	điện thoại
+sp	sản phẩm
+spham	sản phẩm
+nv	nhân viên
+tgdd	thế giới di động
+tgdđ	thế giới di động
+mn	mọi người
+mng	mọi người
+mk	mình
+mik	mình
+mjk	mình
+mh	mình
+bt	bình thường
+bth	bình thường
+vs	với
+j	gì
+r	rồi
+e	em
+wá	quá
+qá	quá
+bít	biết
+bik	biết
+bjt	biết
+mún	muốn
+thik	thích
+thjk	thích
+iu	yêu
+cx	cũng
+cg	cũng
+ntn	như thế nào
+trc	trước
+lm	làm
+ng	người
+nhìu	nhiều
+tks	cảm ơn
+thks	cảm ơn
+thanks	cảm ơn
+ok	ổn
+oke	ổn
+okie	ổn
+okê	ổn
+oki	ổn
+okela	ổn
+sd	sử dụng
+sài	xài
+cty	công ty
+hàg	hàng
+ms	mới
+đag	đang
+dag	đang
+nhg	nhưng
+nhưg	nhưng
+lun	luôn
+fai	phải
+fải	phải
+ae	anh em
+gđ	gia đình
+ib	nhắn tin
+zui	vui
+dui	vui
+zậy	vậy
+dzậy	vậy
+hỉu	hiểu
+bùn	buồn
+hih	hình

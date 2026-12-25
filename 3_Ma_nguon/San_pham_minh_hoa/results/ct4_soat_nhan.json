@@ -1,0 +1,287 @@
+{
+  "seconds": 439.74409654400006,
+  "rows": 220398,
+  "train": 165920,
+  "flagged_train": 16640,
+  "flagged_all": 20792,
+  "by_source": {
+    "UIT-ViSFD": {
+      "train": 7761,
+      "nghi": 992,
+      "nhom": {
+        "về trung tính": 791,
+        "từ trung tính": 172,
+        "ngược cực": 29
+      },
+      "da_sua": 102
+    },
+    "UIT-ViSD4SA (vế câu)": {
+      "train": 17965,
+      "nghi": 1083,
+      "nhom": {
+        "về trung tính": 841,
+        "từ trung tính": 121,
+        "ngược cực": 121
+      },
+      "da_sua": 180
+    },
+    "SA-VLSP2016": {
+      "train": 3904,
+      "nghi": 747,
+      "nhom": {
+        "về trung tính": 398,
+        "từ trung tính": 261,
+        "ngược cực": 88
+      },
+      "da_sua": 33
+    },
+    "AIVIVN-2019": {
+      "train": 12279,
+      "nghi": 333,
+      "nhom": {
+        "ngược cực": 333
+      },
+      "da_sua": 260
+    },
+    "VLSP2018-Nhà hàng": {
+      "train": 2908,
+      "nghi": 246,
+      "nhom": {
+        "về trung tính": 135,
+        "ngược cực": 61,
+        "từ trung tính": 50
+      },
+      "da_sua": 5
+    },
+    "VLSP2018-Khách sạn": {
+      "train": 2939,
+      "nghi": 279,
+      "nhom": {
+        "về trung tính": 209,
+        "từ trung tính": 46,
+        "ngược cực": 24
+      },
+      "da_sua": 4
+    },
+    "UIT-VSFC": {
+      "train": 11281,
+      "nghi": 639,
+      "nhom": {
+        "về trung tính": 448,
+        "ngược cực": 116,
+        "từ trung tính": 75
+      },
+      "da_sua": 84
+    },
+    "UIT-VSMEC": {
+      "train": 5269,
+      "nghi": 1145,
+      "nhom": {
+        "về trung tính": 617,
+        "từ trung tính": 300,
+        "ngược cực": 228
+      },
+      "da_sua": 1
+    },
+    "Tiki (số sao)": {
+      "train": 52954,
+      "nghi": 7468,
+      "nhom": {
+        "về trung tính": 5551,
+        "từ trung tính": 1121,
+        "ngược cực": 796
+      },
+      "da_sua": 1796
+    },
+    "Điện Máy Xanh (số sao)": {
+      "train": 18698,
+      "nghi": 2685,
+      "nhom": {
+        "về trung tính": 1948,
+        "từ trung tính": 587,
+        "ngược cực": 150
+      },
+      "da_sua": 721
+    },
+    "NTC-SCV": {
+      "train": 29962,
+      "nghi": 1023,
+      "nhom": {
+        "ngược cực": 1023
+      },
+      "da_sua": 716
+    }
+  },
+  "corrections": {
+    "AIVIVN-2019": {
+      "thủ công": 260,
+      "tự động": 0
+    },
+    "NTC-SCV": {
+      "thủ công": 192,
+      "tự động": 524
+    },
+    "SA-VLSP2016": {
+      "thủ công": 33,
+      "tự động": 0
+    },
+    "Tiki (số sao)": {
+      "thủ công": 722,
+      "tự động": 1074
+    },
+    "UIT-VSFC": {
+      "thủ công": 84,
+      "tự động": 0
+    },
+    "UIT-VSMEC": {
+      "thủ công": 1,
+      "tự động": 0
+    },
+    "UIT-ViSD4SA (vế câu)": {
+      "thủ công": 180,
+      "tự động": 0
+    },
+    "UIT-ViSFD": {
+      "thủ công": 102,
+      "tự động": 0
+    },
+    "VLSP2018-Khách sạn": {
+      "thủ công": 4,
+      "tự động": 0
+    },
+    "VLSP2018-Nhà hàng": {
+      "thủ công": 5,
+      "tự động": 0
+    },
+    "Điện Máy Xanh (số sao)": {
+      "thủ công": 180,
+      "tự động": 541
+    }
+  },
+  "review": [
+    {
+      "nguon": "AIVIVN-2019",
+      "nhom": "ngược cực",
+      "da_doc": 343,
+      "sai_nhan": 260
+    },
+    {
+      "nguon": "NTC-SCV",
+      "nhom": "ngược cực",
+      "da_doc": 244,
+      "sai_nhan": 192
+    },
+    {
+      "nguon": "SA-VLSP2016",
+      "nhom": "ngược cực",
+      "da_doc": 84,
+      "sai_nhan": 3
+    },
+    {
+      "nguon": "SA-VLSP2016",
+      "nhom": "từ trung tính",
+      "da_doc": 261,
+      "sai_nhan": 30
+    },
+    {
+      "nguon": "Tiki (số sao)",
+      "nhom": "ngược cực",
+      "da_doc": 771,
+      "sai_nhan": 653
+    },
+    {
+      "nguon": "Tiki (số sao)",
+      "nhom": "từ trung tính",
+      "da_doc": 68,
+      "sai_nhan": 61
+    },
+    {
+      "nguon": "Tiki (số sao)",
+      "nhom": "về trung tính",
+      "da_doc": 50,
+      "sai_nhan": 8
+    },
+    {
+      "nguon": "UIT-VSFC",
+      "nhom": "ngược cực",
+      "da_doc": 116,
+      "sai_nhan": 54
+    },
+    {
+      "nguon": "UIT-VSFC",
+      "nhom": "từ trung tính",
+      "da_doc": 77,
+      "sai_nhan": 29
+    },
+    {
+      "nguon": "UIT-VSFC",
+      "nhom": "về trung tính",
+      "da_doc": 30,
+      "sai_nhan": 1
+    },
+    {
+      "nguon": "UIT-VSMEC",
+      "nhom": "ngược cực",
+      "da_doc": 60,
+      "sai_nhan": 1
+    },
+    {
+      "nguon": "UIT-ViSD4SA (vế câu)",
+      "nhom": "ngược cực",
+      "da_doc": 117,
+      "sai_nhan": 56
+    },
+    {
+      "nguon": "UIT-ViSD4SA (vế câu)",
+      "nhom": "từ trung tính",
+      "da_doc": 117,
+      "sai_nhan": 29
+    },
+    {
+      "nguon": "UIT-ViSD4SA (vế câu)",
+      "nhom": "về trung tính",
+      "da_doc": 811,
+      "sai_nhan": 95
+    },
+    {
+      "nguon": "UIT-ViSFD",
+      "nhom": "ngược cực",
+      "da_doc": 25,
+      "sai_nhan": 8
+    },
+    {
+      "nguon": "UIT-ViSFD",
+      "nhom": "từ trung tính",
+      "da_doc": 170,
+      "sai_nhan": 94
+    },
+    {
+      "nguon": "VLSP2018-Khách sạn",
+      "nhom": "ngược cực",
+      "da_doc": 29,
+      "sai_nhan": 4
+    },
+    {
+      "nguon": "VLSP2018-Nhà hàng",
+      "nhom": "ngược cực",
+      "da_doc": 30,
+      "sai_nhan": 5
+    },
+    {
+      "nguon": "Điện Máy Xanh (số sao)",
+      "nhom": "ngược cực",
+      "da_doc": 160,
+      "sai_nhan": 134
+    },
+    {
+      "nguon": "Điện Máy Xanh (số sao)",
+      "nhom": "từ trung tính",
+      "da_doc": 50,
+      "sai_nhan": 46
+    }
+  ],
+  "auto_check": {
+    "n": 85,
+    "ok": 79
+  }
+}

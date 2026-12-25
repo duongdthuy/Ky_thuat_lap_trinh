@@ -1,0 +1,5 @@
+AIVIVN 2019 - cuoc thi "Phan loai sac thai binh luan" (16.087 danh gia san pham thuong mai dien tu)
+Nhan: 0 = tich cuc, 1 = tieu cuc. Chia 80/10/10 (train/dev/test) theo nhan, seed 42.
+Nguon tai: https://github.com/minhpqn/aivivn_1_ensemble_7th_place (data/train.crash).
+Trang cuoc thi: https://www.aivivn.com/contests/1
+Dieu khoan: du lieu cuoc thi, chi dung cho muc dich hoc tap, nghien cuu.

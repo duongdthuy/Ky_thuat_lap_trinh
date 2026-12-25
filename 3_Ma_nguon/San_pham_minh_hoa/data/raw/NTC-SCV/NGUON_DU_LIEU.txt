@@ -1,0 +1,8 @@
+NTC-SCV - 50.000 danh gia nha hang, quan an (Foody), nhan tich cuc/tieu cuc
+Chia: data_train/train (30.000) -> train; data_train/test (10.000) -> dev; data_test/test (10.000) -> test.
+Van ban goc da tach tu bang dau "_" (vd "com_chien"); chuong trinh doi "_" thanh dau cach truoc khi xu ly.
+Nguon tai: https://github.com/congnghia0609/ntc-scv (data/data_train.zip, data/data_test.zip), giay phep Apache 2.0 (tep LICENSE).
+Nhan YEU: nhom tac gia gan nhan theo diem danh gia trung binh tren Foody (tren 8,5 -> tich cuc,
+duoi 5 -> tieu cuc), khong gan tay tung binh luan (xem Q. T. Nguyen va cong su, "Fine-Tuning BERT
+for Sentiment Analysis of Vietnamese Reviews", arXiv:2011.10426, 2020). Vi vay kho xep nguon nay vao
+nhom nhan yeu (giam trong so mot nua) va da soat, sua cac binh luan co diem nguoc noi dung (data/sua_nhan.csv).

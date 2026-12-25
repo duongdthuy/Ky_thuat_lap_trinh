@@ -1,0 +1,79 @@
+﻿text,label,domain
+"Phim cảm động, xem xong vẫn còn nghĩ mãi",tích cực,Phim ảnh
+"Kỹ xảo đẹp mắt, nhạc phim rất cuốn",tích cực,Phim ảnh
+"Kịch bản lủng củng, xem được nửa phim thì bỏ về",tiêu cực,Phim ảnh
+"Phim hơi dài, đoạn giữa lê thê buồn ngủ",tiêu cực,Phim ảnh
+"Rạp đông nhưng ghế ngồi êm, âm thanh tốt",tích cực,Phim ảnh
+"Suất chiếu lúc 8 giờ tối, phim dài 120 phút",trung tính,Phim ảnh
+"Chuyến đi rất vui, hướng dẫn viên vui tính và chu đáo",tích cực,Du lịch
+"Bãi biển sạch, nước trong xanh, đồ ăn hải sản tươi",tích cực,Du lịch
+"Tour bị đổi lịch trình liên tục, xe đón trễ hơn một tiếng",tiêu cực,Du lịch
+"Điểm tham quan quá đông, chen chúc mệt mỏi",tiêu cực,Du lịch
+Đoàn khởi hành lúc 6 giờ sáng từ Hà Nội,trung tính,Du lịch
+"Homestay ấm cúng, chủ nhà nhiệt tình chỉ đường",tích cực,Du lịch
+"Mở tài khoản online nhanh, chỉ mất năm phút",tích cực,Ngân hàng
+"Nhân viên giao dịch tư vấn tận tình, dễ hiểu",tích cực,Ngân hàng
+Phí duy trì thẻ quá cao mà không báo trước,tiêu cực,Ngân hàng
+Tổng đài gọi mãi không ai bắt máy,tiêu cực,Ngân hàng
+Lãi suất tiết kiệm kỳ hạn 12 tháng là 5%,trung tính,Ngân hàng
+Cho hỏi thẻ tín dụng có rút tiền mặt được không,trung tính,Ngân hàng
+"Bác sĩ hỏi han kỹ, giải thích rõ ràng từng loại thuốc",tích cực,Y tế
+"Phòng khám sạch sẽ, gọi số đúng thứ tự",tích cực,Y tế
+"Xếp hàng ba tiếng mới được khám, rất mệt",tiêu cực,Y tế
+"Thái độ y tá khó chịu, quát người bệnh",tiêu cực,Y tế
+Kết quả xét nghiệm sẽ có sau hai ngày,trung tính,Y tế
+"Tài xế lái êm, xe thơm tho, đến nơi đúng giờ",tích cực,Giao thông
+"Đặt xe dễ, giá hiển thị rõ ràng trước khi đi",tích cực,Giao thông
+"Tài xế đòi thêm tiền ngoài ứng dụng, rất bực",tiêu cực,Giao thông
+"Xe buýt đến trễ, trong xe nóng nực",tiêu cực,Giao thông
+Chuyến xe khởi hành từ bến Mỹ Đình,trung tính,Giao thông
+"Game đồ họa đẹp, chơi mượt, cốt truyện hấp dẫn",tích cực,Trò chơi
+"Cập nhật mới làm game giật lag, hay văng ra màn hình chính",tiêu cực,Trò chơi
+"Nạp tiền nhiều mới mạnh, chơi miễn phí rất thiệt",tiêu cực,Trò chơi
+Bản cập nhật tháng này thêm hai nhân vật mới,trung tính,Trò chơi
+"Cộng đồng người chơi thân thiện, hay giúp người mới",tích cực,Trò chơi
+"Cuốn sách viết dễ hiểu, nhiều ví dụ thực tế",tích cực,Sách
+"Bản dịch sai chính tả nhiều, đọc rất khó chịu",tiêu cực,Sách
+"Khóa học online bài giảng ngắn gọn, giảng viên trả lời câu hỏi nhanh",tích cực,Giáo dục trực tuyến
+"Video bài giảng mờ, tiếng nhỏ, không có tài liệu kèm theo",tiêu cực,Giáo dục trực tuyến
+Khóa học gồm 12 chương và một bài kiểm tra cuối kỳ,trung tính,Giáo dục trực tuyến
+"Buổi hòa nhạc tuyệt vời, khán giả hát theo cả buổi",tích cực,Âm nhạc
+"Âm thanh sân khấu bị vỡ, ca sĩ hát nhép",tiêu cực,Âm nhạc
+"Ban tổ chức xếp chỗ lộn xộn, vào cửa mất cả tiếng",tiêu cực,Âm nhạc
+Vé được mở bán từ thứ sáu tuần này,trung tính,Âm nhạc
+"Đội chơi quyết tâm, lội ngược dòng quá xuất sắc",tích cực,Thể thao
+"Trọng tài bắt thiên vị, trận đấu mất hết hứng thú",tiêu cực,Thể thao
+"Phòng tập rộng, máy móc mới, huấn luyện viên nhiệt tình",tích cực,Thể thao
+Trận đấu bắt đầu lúc 19 giờ trên sân Mỹ Đình,trung tính,Thể thao
+"Mạng cáp quang ổn định, xem phim không giật",tích cực,Viễn thông
+"Internet rớt liên tục, báo kỹ thuật ba ngày không ai đến",tiêu cực,Viễn thông
+Gói cước mới có 4GB dữ liệu mỗi ngày,trung tính,Viễn thông
+"Thủ tục làm căn cước nhanh gọn, cán bộ hướng dẫn tận tình",tích cực,Dịch vụ công
+Nộp hồ sơ online nhưng hệ thống báo lỗi suốt,tiêu cực,Dịch vụ công
+Bộ phận một cửa làm việc từ thứ hai đến thứ sáu,trung tính,Dịch vụ công
+"Căn hộ thoáng mát, an ninh tốt, hàng xóm thân thiện",tích cực,Nhà ở
+"Chung cư mới ở một năm đã thấm dột, ban quản lý làm ngơ",tiêu cực,Nhà ở
+"Dự án có ba tòa, mỗi tòa hai mươi tầng",trung tính,Nhà ở
+"Kem dưỡng thấm nhanh, da mềm hẳn sau một tuần",tích cực,Mỹ phẩm
+"Dùng xong bị nổi mẩn đỏ, không dám dùng tiếp",tiêu cực,Mỹ phẩm
+"Son lên màu chuẩn, giữ màu được lâu",tích cực,Mỹ phẩm
+Chai dầu gội dung tích 650ml,trung tính,Mỹ phẩm
+Shipper giao trễ hai ngày mà không gọi báo trước,tiêu cực,Chuyển phát
+"Bưu kiện đến nơi nguyên vẹn, đóng gói kỹ",tích cực,Chuyển phát
+Đơn hàng đang được vận chuyển đến kho Đà Nẵng,trung tính,Chuyển phát
+"Công ty môi trường thân thiện, sếp tâm lý",tích cực,Công việc
+Làm thêm giờ liên tục mà không được trả lương,tiêu cực,Công việc
+Ca làm việc bắt đầu lúc 8 giờ sáng,trung tính,Công việc
+"Hôm nay được điểm cao, vui quá trời luôn",tích cực,Đời sống
+"Kẹt xe cả tiếng đồng hồ, mệt muốn xỉu",tiêu cực,Đời sống
+"Trời nắng đẹp, đi dạo công viên thật dễ chịu",tích cực,Đời sống
+"Mất điện cả buổi chiều, nóng không chịu nổi",tiêu cực,Đời sống
+Chiều nay mình đi siêu thị mua đồ,trung tính,Đời sống
+Em bé nhà hàng xóm dễ thương ghê,tích cực,Đời sống
+"Bạn ấy nói chuyện thô lỗ, khó gần",tiêu cực,Đời sống
+Cuối tuần này cả nhà về quê,trung tính,Đời sống
+Đồ ăn ổn nhưng phải chờ hơi lâu,trung tính,Ẩm thực
+Phòng không được sạch lắm,tiêu cực,Khách sạn
+"Không có gì để chê, rất hài lòng",tích cực,Mua sắm
+Chẳng thấy hiệu quả gì sau một tháng dùng,tiêu cực,Mỹ phẩm
+Giá không rẻ nhưng chất lượng xứng đáng,trung tính,Mua sắm

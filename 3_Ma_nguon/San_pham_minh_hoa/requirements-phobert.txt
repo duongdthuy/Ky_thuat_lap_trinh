@@ -1,0 +1,6 @@
+# Thư viện bổ sung cho ct3_phobert.py (tinh chỉnh PhoBERT).
+# Cài đặt: pip install -r requirements-phobert.txt
+# Lần chạy đầu cần Internet để tải vinai/phobert-base-v2 (~540 MB).
+-r requirements.txt
+torch>=2.2              # 2.15.0 (CPU hoặc GPU CUDA)
+transformers>=4.40      # 5.27.0

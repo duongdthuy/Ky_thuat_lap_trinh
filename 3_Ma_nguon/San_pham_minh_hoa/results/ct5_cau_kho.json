@@ -1,0 +1,438 @@
+{
+ "sinh_cau": {
+  "tong": 160129,
+  "cau_goc": 9690,
+  "theo_loai": {
+   "chê ngầm | negative": 28319,
+   "khen chê thẳng | positive": 42187,
+   "khen ngầm | positive": 29144,
+   "kể sự việc | neutral": 12898,
+   "mỉa mai | negative": 47581
+  }
+ },
+ "huan_luyen": {
+  "C": 64.0,
+  "luat": {
+   "tau": 0.6,
+   "min_strength": 1.5,
+   "pmin": 0.45,
+   "question": 0.5,
+   "blend": 0.3,
+   "nokw": 0.0,
+   "qtau": 0.7,
+   "override": 3.0
+  },
+  "giay": 509.99447510600294,
+  "so_cau_kho": 165920,
+  "so_cau_them": {
+   "Câu khó tự soạn": 160129,
+   "Câu viết không dấu": 37586
+  },
+  "dac_trung": 431659,
+  "dac_trung_y": 127183,
+  "vong_lap": 600,
+  "mb": 11.170394
+ },
+ "danh_gia": {
+  "truoc": {
+   "test_all_avg": 0.713874809831225,
+   "test_gold_avg": 0.7110275164567987,
+   "accuracy": 0.8443260958623515,
+   "test": [
+    {
+     "source": "UIT-ViSFD",
+     "domain": "Điện thoại",
+     "weak": false,
+     "n": 2224,
+     "macro_f1": 0.7539661488152117,
+     "accuracy": 0.829136690647482
+    },
+    {
+     "source": "UIT-ViSD4SA (vế câu)",
+     "domain": "Điện thoại",
+     "weak": false,
+     "n": 5763,
+     "macro_f1": 0.7834063598768833,
+     "accuracy": 0.8747180288044422
+    },
+    {
+     "source": "SA-VLSP2016",
+     "domain": "Công nghệ",
+     "weak": false,
+     "n": 508,
+     "macro_f1": 0.6646380318442012,
+     "accuracy": 0.6594488188976378
+    },
+    {
+     "source": "AIVIVN-2019",
+     "domain": "Mua sắm trực tuyến",
+     "weak": false,
+     "n": 1594,
+     "macro_f1": 0.9004869777804065,
+     "accuracy": 0.8657465495608532
+    },
+    {
+     "source": "VLSP2018-Nhà hàng",
+     "domain": "Ẩm thực – nhà hàng",
+     "weak": false,
+     "n": 500,
+     "macro_f1": 0.6253448708301982,
+     "accuracy": 0.906
+    },
+    {
+     "source": "VLSP2018-Khách sạn",
+     "domain": "Khách sạn – du lịch",
+     "weak": false,
+     "n": 600,
+     "macro_f1": 0.6086692231692817,
+     "accuracy": 0.81
+    },
+    {
+     "source": "UIT-VSFC",
+     "domain": "Giáo dục",
+     "weak": false,
+     "n": 3156,
+     "macro_f1": 0.7198085990986458,
+     "accuracy": 0.8678707224334601
+    },
+    {
+     "source": "UIT-VSMEC",
+     "domain": "Mạng xã hội",
+     "weak": false,
+     "n": 654,
+     "macro_f1": 0.6318999202395615,
+     "accuracy": 0.6620795107033639
+    },
+    {
+     "source": "Tiki (số sao)",
+     "domain": "Mua sắm trực tuyến",
+     "weak": true,
+     "n": 3199,
+     "macro_f1": 0.6060853340041895,
+     "accuracy": 0.8243201000312598
+    },
+    {
+     "source": "Điện Máy Xanh (số sao)",
+     "domain": "Điện máy – gia dụng",
+     "weak": true,
+     "n": 1101,
+     "macro_f1": 0.6753888652963559,
+     "accuracy": 0.7892824704813806
+    },
+    {
+     "source": "NTC-SCV",
+     "domain": "Ẩm thực – nhà hàng",
+     "weak": true,
+     "n": 9993,
+     "macro_f1": 0.8829285771885392,
+     "accuracy": 0.8520964675272691
+    }
+   ],
+   "tu_nhien": {
+    "khen ngầm (không có từ khóa)": {
+     "n": 1024,
+     "dung": 0.421875
+    },
+    "chê ngầm (không có từ khóa)": {
+     "n": 1332,
+     "dung": 0.704954954954955
+    },
+    "chê mà chỉ có từ khen": {
+     "n": 698,
+     "dung": 0.3022922636103152
+    },
+    "viết không dấu": {
+     "n": 171,
+     "dung": 0.7719298245614035
+    }
+   },
+   "cau_kiem_tra": 56,
+   "ve_kiem_tra": 64,
+   "bo_kiem_tra": {
+    "kể sự việc": {
+     "n": 60,
+     "dung": 42
+    },
+    "mỉa mai": {
+     "n": 60,
+     "dung": 24
+    },
+    "chê ngầm": {
+     "n": 40,
+     "dung": 28
+    },
+    "khen ngầm": {
+     "n": 35,
+     "dung": 15
+    },
+    "không dấu": {
+     "n": 60,
+     "dung": 54
+    },
+    "đối chứng": {
+     "n": 30,
+     "dung": 26
+    },
+    "tổng": {
+     "n": 285,
+     "dung": 189
+    }
+   }
+  },
+  "sau": {
+   "test_all_avg": 0.7141888484293873,
+   "test_gold_avg": 0.7108705568074702,
+   "accuracy": 0.8535094906459102,
+   "test": [
+    {
+     "source": "UIT-ViSFD",
+     "domain": "Điện thoại",
+     "weak": false,
+     "n": 2224,
+     "macro_f1": 0.728324633479628,
+     "accuracy": 0.8255395683453237
+    },
+    {
+     "source": "UIT-ViSD4SA (vế câu)",
+     "domain": "Điện thoại",
+     "weak": false,
+     "n": 5763,
+     "macro_f1": 0.7907573284194113,
+     "accuracy": 0.8840881485337497
+    },
+    {
+     "source": "SA-VLSP2016",
+     "domain": "Công nghệ",
+     "weak": false,
+     "n": 508,
+     "macro_f1": 0.6746239832155325,
+     "accuracy": 0.6732283464566929
+    },
+    {
+     "source": "AIVIVN-2019",
+     "domain": "Mua sắm trực tuyến",
+     "weak": false,
+     "n": 1594,
+     "macro_f1": 0.8997261610344267,
+     "accuracy": 0.8764115432873275
+    },
+    {
+     "source": "VLSP2018-Nhà hàng",
+     "domain": "Ẩm thực – nhà hàng",
+     "weak": false,
+     "n": 500,
+     "macro_f1": 0.6627598969483653,
+     "accuracy": 0.914
+    },
+    {
+     "source": "VLSP2018-Khách sạn",
+     "domain": "Khách sạn – du lịch",
+     "weak": false,
+     "n": 600,
+     "macro_f1": 0.5772357509234767,
+     "accuracy": 0.8033333333333333
+    },
+    {
+     "source": "UIT-VSFC",
+     "domain": "Giáo dục",
+     "weak": false,
+     "n": 3156,
+     "macro_f1": 0.725978483637571,
+     "accuracy": 0.8745247148288974
+    },
+    {
+     "source": "UIT-VSMEC",
+     "domain": "Mạng xã hội",
+     "weak": false,
+     "n": 654,
+     "macro_f1": 0.6275582168013502,
+     "accuracy": 0.6666666666666666
+    },
+    {
+     "source": "Tiki (số sao)",
+     "domain": "Mua sắm trực tuyến",
+     "weak": true,
+     "n": 3199,
+     "macro_f1": 0.6087828671889116,
+     "accuracy": 0.8421381681775555
+    },
+    {
+     "source": "Điện Máy Xanh (số sao)",
+     "domain": "Điện máy – gia dụng",
+     "weak": true,
+     "n": 1101,
+     "macro_f1": 0.6714815882964339,
+     "accuracy": 0.7992733878292462
+    },
+    {
+     "source": "NTC-SCV",
+     "domain": "Ẩm thực – nhà hàng",
+     "weak": true,
+     "n": 9993,
+     "macro_f1": 0.888848422778153,
+     "accuracy": 0.8628039627739418
+    }
+   ],
+   "tu_nhien": {
+    "khen ngầm (không có từ khóa)": {
+     "n": 1024,
+     "dung": 0.5556640625
+    },
+    "chê ngầm (không có từ khóa)": {
+     "n": 1332,
+     "dung": 0.7252252252252253
+    },
+    "chê mà chỉ có từ khen": {
+     "n": 698,
+     "dung": 0.3510028653295129
+    },
+    "viết không dấu": {
+     "n": 171,
+     "dung": 0.7660818713450293
+    }
+   },
+   "cau_kiem_tra": 54,
+   "ve_kiem_tra": 68,
+   "bo_kiem_tra": {
+    "kể sự việc": {
+     "n": 60,
+     "dung": 51
+    },
+    "mỉa mai": {
+     "n": 60,
+     "dung": 43
+    },
+    "chê ngầm": {
+     "n": 40,
+     "dung": 33
+    },
+    "khen ngầm": {
+     "n": 35,
+     "dung": 29
+    },
+    "không dấu": {
+     "n": 60,
+     "dung": 58
+    },
+    "đối chứng": {
+     "n": 30,
+     "dung": 30
+    },
+    "tổng": {
+     "n": 285,
+     "dung": 244
+    }
+   },
+   "dev_all_avg": 0.711229279038072
+  },
+  "khoi_phuc_dau": {
+   "cau": 3000,
+   "moi_am_tiet": 0.9402498405889513,
+   "am_tiet_co_dau": 0.929860549517742
+  },
+  "bo_dau": {
+   "n": 3000,
+   "cau_goc": 0.859,
+   "co_khoi_phuc": 0.8506666666666667,
+   "khong_khoi_phuc": 0.6513333333333333
+  },
+  "tre_ms": 10.27793849993941
+ },
+ "duong_hoc": [
+  {
+   "cau_goc": 0,
+   "cau_sinh": 0,
+   "dung": 0.48438893844781444,
+   "n": 2242,
+   "theo_loai": {
+    "chê ngầm": 0.6849056603773584,
+    "khen ngầm": 0.22653061224489796,
+    "khen thật": 0.6629464285714286,
+    "kể sự việc": 0.47985347985347987,
+    "mỉa mai": 0.36726546906187624
+   }
+  },
+  {
+   "cau_goc": 1224,
+   "cau_sinh": 14702,
+   "dung": 0.6284567350579839,
+   "n": 2242,
+   "theo_loai": {
+    "chê ngầm": 0.779245283018868,
+    "khen ngầm": 0.4387755102040816,
+    "khen thật": 0.640625,
+    "kể sự việc": 0.6446886446886447,
+    "mỉa mai": 0.6347305389221557
+   }
+  },
+  {
+   "cau_goc": 2348,
+   "cau_sinh": 29557,
+   "dung": 0.6833184656556646,
+   "n": 2242,
+   "theo_loai": {
+    "chê ngầm": 0.7811320754716982,
+    "khen ngầm": 0.5265306122448979,
+    "khen thật": 0.71875,
+    "kể sự việc": 0.7472527472527473,
+    "mỉa mai": 0.6666666666666666
+   }
+  },
+  {
+   "cau_goc": 4227,
+   "cau_sinh": 60242,
+   "dung": 0.7488849241748439,
+   "n": 2242,
+   "theo_loai": {
+    "chê ngầm": 0.8132075471698114,
+    "khen ngầm": 0.6510204081632653,
+    "khen thật": 0.7544642857142857,
+    "kể sự việc": 0.8278388278388278,
+    "mỉa mai": 0.7285429141716567
+   }
+  },
+  {
+   "cau_goc": 6680,
+   "cau_sinh": 125504,
+   "dung": 0.7805530776092774,
+   "n": 2242,
+   "theo_loai": {
+    "chê ngầm": 0.8207547169811321,
+    "khen ngầm": 0.7122448979591837,
+    "khen thật": 0.765625,
+    "kể sự việc": 0.8827838827838828,
+    "mỉa mai": 0.7624750499001997
+   }
+  }
+ ],
+ "ban_truoc": {
+  "kể sự việc": {
+   "n": 60,
+   "dung": 42
+  },
+  "mỉa mai": {
+   "n": 60,
+   "dung": 15
+  },
+  "chê ngầm": {
+   "n": 40,
+   "dung": 28
+  },
+  "khen ngầm": {
+   "n": 35,
+   "dung": 10
+  },
+  "không dấu": {
+   "n": 60,
+   "dung": 36
+  },
+  "đối chứng": {
+   "n": 30,
+   "dung": 25
+  },
+  "tổng": {
+   "n": 285,
+   "dung": 156
+  }
+ }
+}

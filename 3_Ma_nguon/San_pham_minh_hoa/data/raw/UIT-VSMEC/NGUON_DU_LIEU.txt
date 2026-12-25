@@ -1,0 +1,8 @@
+UIT-VSMEC - Vietnamese Social Media Emotion Corpus (6.927 binh luan mang xa hoi, 7 cam xuc)
+Linh vuc: mang xa hoi. Quy doi: Enjoyment -> tich cuc; Sadness, Anger, Disgust, Fear -> tieu cuc;
+Other -> trung tinh; Surprise bo qua (co the vui hoac buon). Giu nguyen train/valid/test.
+Nguon tai: https://github.com/minkduck/KG-BERT-Vietnamese-Emotion-Classification (data/vsmec/uit-vsmec.zip),
+da chuyen tu .xlsx sang .csv. Ban goc cua nhom UIT-NLP.
+Trich dan: V. A. Ho et al., "Emotion Recognition for Vietnamese Social Media Text," PACLING 2019,
+CCIS vol. 1215, Springer, 2020, pp. 319-333.
+Dieu khoan: chi dung cho muc dich hoc tap, nghien cuu.

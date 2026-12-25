@@ -1,0 +1,209 @@
+﻿ma,nhan,loai,cau
+c1,negative,mỉa mai,"Loa kéo nghe êm tai thật, bật bài ru con mà cửa kính rung bần bật."
+c1,positive,khen thật,"Loa kéo nghe êm tai thật, bật bài ru con là thằng bé lim dim luôn."
+c2,negative,mỉa mai,"Công nhận thợ sơn có mắt thẩm mỹ, tường một phòng ra được bốn màu trắng khác nhau."
+c2,positive,khen thật,"Công nhận thợ sơn có mắt thẩm mỹ, phối màu xong phòng bé tí nhìn rộng hẳn."
+c3,negative,mỉa mai,"Bún đậu đúng điệu ghê, mắm tôm loãng như nước rửa bát."
+c3,positive,khen thật,"Bún đậu đúng điệu ghê, đậu vớt từ chảo ra đĩa còn sủi tăm."
+c4,negative,mỉa mai,"Ghế massage phê lắm, ngồi dậy lưng bầm hai vệt."
+c4,positive,khen thật,"Ghế massage phê lắm, ngồi mười phút là ngáy khò khò."
+c5,negative,mỉa mai,"Hãng tàu chuyên nghiệp quá, mười giờ chạy mà mười hai giờ mới báo dời sang hôm sau."
+c5,positive,khen thật,"Hãng tàu chuyên nghiệp quá, biển động là gọi từng khách đổi vé miễn phí."
+c6,negative,mỉa mai,"Áo mưa này xịn thật, che được mỗi cái cổ."
+c6,positive,khen thật,"Áo mưa này xịn thật, đi giữa bão về trong người khô ráo."
+c7,negative,mỉa mai,"Cậu em rể siêng lắm, cả nhà gói bánh thì cậu nằm võng lướt điện thoại."
+c7,positive,khen thật,"Cậu em rể siêng lắm, cả nhà chưa dậy đã thấy quét xong cái sân."
+c8,negative,mỉa mai,"Vòi hoa sen mạnh ghê, gội đầu nửa tiếng chưa trôi hết xà phòng."
+c8,positive,khen thật,"Vòi hoa sen mạnh ghê, đứng dưới một lát tan hết mỏi vai."
+c9,negative,mỉa mai,"Phần mềm học tiếng Nhật hay phết, học một trăm bài vẫn chưa biết chào."
+c9,positive,khen thật,"Phần mềm học tiếng Nhật hay phết, học hai tháng đã gọi được món bên Osaka."
+c10,negative,mỉa mai,"Câu lạc bộ gắn kết quá, sinh nhật trưởng nhóm có đúng trưởng nhóm tới."
+c10,positive,khen thật,"Câu lạc bộ gắn kết quá, có đứa nằm viện là chia ca nhau vào trông."
+c11,negative,mỉa mai,"Nồi chiên này tiện khỏi nói, chiên xong ngồi cọ cả buổi tối."
+c11,positive,khen thật,"Nồi chiên này tiện khỏi nói, bỏ cá vào rồi đi tắm, ra là có ăn."
+c12,negative,mỉa mai,"Biên tập viên có tâm lắm, tên tác giả ngoài bìa in sai chính tả."
+c12,positive,khen thật,"Biên tập viên có tâm lắm, chú thích từng từ địa phương ở cuối trang."
+c13,negative,mỉa mai,"Trạm thu phí thông thoáng ghê, xếp hàng từ lúc bụng no tới lúc bụng đói."
+c13,positive,khen thật,"Trạm thu phí thông thoáng ghê, xe lăn qua chẳng cần đạp phanh."
+c14,negative,mỉa mai,"Đồ chơi gỗ an toàn thật, dằm đâm tay cháu ba mũi."
+c14,positive,khen thật,"Đồ chơi gỗ an toàn thật, cạnh nào cũng mài tròn vo."
+c15,negative,mỉa mai,"Bà chủ xởi lởi quá, xin thêm cọng hành cũng cộng vào hóa đơn."
+c15,positive,khen thật,"Bà chủ xởi lởi quá, khách ăn chay là tự tay xào riêng cho một đĩa."
+c16,negative,mỉa mai,"Đường đua tổ chức bài bản ghê, chạy về tới đích thì ban tổ chức dọn cổng mất rồi."
+c16,positive,khen thật,"Đường đua tổ chức bài bản ghê, cứ hai cây số lại có bàn nước với người cổ vũ."
+c17,negative,mỉa mai,"Gối cao su nâng niu giấc ngủ thật, sáng nào dậy cũng vẹo cổ."
+c17,positive,khen thật,"Gối cao su nâng niu giấc ngủ thật, ông bà nội đòi mua thêm hai cái gửi về quê."
+c18,negative,mỉa mai,"Tủ quần áo chắc cú lắm, treo năm cái áo khoác là sập thanh ngang."
+c18,positive,khen thật,"Tủ quần áo chắc cú lắm, thằng cu đu vào cánh cửa mà chẳng suy suyển."
+c19,negative,mỉa mai,"Khen cho cái máy bơm, chạy cả đêm mà bể vẫn trơ đáy."
+c19,positive,khen thật,"Khen cho cái máy bơm, chạy một tiếng là tưới xong ba sào ruộng."
+c20,negative,mỉa mai,"Đúng là thầy giáo quốc dân, nửa học kỳ trôi qua mà toàn nói chuyện mua đất."
+c20,positive,khen thật,"Đúng là thầy giáo quốc dân, đứa sợ toán nhất lớp cũng xin lên bảng."
+c21,negative,mỉa mai,"Bảo hành nhanh gọn thật, gửi máy từ mùa vải mà mùa cam chưa thấy trả."
+c21,positive,khen thật,"Bảo hành nhanh gọn thật, sáng đưa máy trưa đã gọi ra lấy."
+c22,negative,mỉa mai,"Bãi biển hoang sơ thiệt, hoang sơ tới mức rác ba năm chưa ai động vào."
+c22,positive,khen thật,"Bãi biển hoang sơ thiệt, sáng ra chỉ có vết chân mình với vết chân còng."
+c23,negative,mỉa mai,"Phòng khám văn minh ghê, bệnh nhân cãi nhau giành số ngay trước mặt bảo vệ."
+c23,positive,khen thật,"Phòng khám văn minh ghê, người già tới là có người dắt vào ghế ngồi."
+c24,negative,mỉa mai,"Kính cường lực cứng cáp lắm, bỏ túi quần ngồi xuống nghe cái rắc."
+c24,positive,khen thật,"Kính cường lực cứng cáp lắm, rơi từ gác lửng xuống nền gạch vẫn nguyên."
+c25,negative,mỉa mai,"Chuyến dã ngoại nhớ đời, hai mươi đứa chia nhau bốn chai nước giữa trưa hè."
+c25,positive,khen thật,"Chuyến dã ngoại nhớ đời, tối đốt lửa nướng khoai mà chẳng đứa nào chịu vào lều."
+c26,negative,mỉa mai,"Ứng dụng giữ chỗ tiện quá, tới quán đưa mã thì họ bảo chưa nghe tên bao giờ."
+c26,positive,khen thật,"Ứng dụng giữ chỗ tiện quá, đang trên taxi bấm một cái là có bàn cạnh cửa sổ."
+c27,negative,mỉa mai,"Keo dán sắt dính khỏe thật, dính được mỗi ngón tay mình."
+c27,positive,khen thật,"Keo dán sắt dính khỏe thật, dán lại quai chảo mà nấu cả năm chưa bung."
+c28,negative,mỉa mai,"Vé gia đình hời ghê, tính ra mỗi người trả cao hơn mua lẻ hai chục."
+c28,positive,khen thật,"Vé gia đình hời ghê, năm người đi mà rẻ bằng ba."
+c29,negative,mỉa mai,"Anh giám đốc gương mẫu lắm, cấm nhân viên hút thuốc rồi vào phòng họp châm điếu xì gà."
+c29,positive,khen thật,"Anh giám đốc gương mẫu lắm, mất điện là tự vác bình nước leo bộ chín tầng."
+c30,negative,mỉa mai,"Vali này bền khủng khiếp, mới lên băng chuyền một lần đã rụng hai bánh."
+c30,positive,khen thật,"Vali này bền khủng khiếp, theo mình qua mười hai nước mà bánh vẫn trơn."
+c31,negative,mỉa mai,"Mẹ chồng quý mình lắm, giỗ nào cũng nhớ gọi mình về rửa bát."
+c31,positive,khen thật,"Mẹ chồng quý mình lắm, mình ốm nghén là bà bắt xe đò lên nấu cho từng bữa."
+c32,negative,mỉa mai,"Khoai lang mật ngọt ghê, chấm cả hũ đường mới nuốt nổi."
+c32,positive,khen thật,"Khoai lang mật ngọt ghê, nướng lên mật chảy dính cả tay."
+c33,negative,mỉa mai,"Công viên xanh mát thật, cả khu được ba cái cây cảnh trong chậu."
+c33,positive,khen thật,"Công viên xanh mát thật, trưa hè trải chiếu dưới gốc cây ngủ quên trời đất."
+c34,negative,mỉa mai,"Dây sạc này trâu bò lắm, cắm tới lần thứ tư thì hở ruột."
+c34,positive,khen thật,"Dây sạc này trâu bò lắm, mèo gặm chán chê mà vẫn sạc vù vù."
+c35,negative,mỉa mai,"Hội phụ huynh dân chủ ghê, chốt mức đóng xong mới mời mọi người góp ý."
+c35,positive,khen thật,"Hội phụ huynh dân chủ ghê, khoản nào chưa đồng thuận là gác lại không thu."
+c36,negative,mỉa mai,"Cảm ơn nhà xe, nhờ lái ẩu mà mình tỉnh ngủ suốt mười hai tiếng."
+c36,positive,khen thật,"Cảm ơn nhà xe, nhờ lái đằm mà bà mình lần đầu đi xa không phải uống thuốc."
+c37,negative,mỉa mai,"Quản trò duyên dáng quá, cả hội trường cúi đầu bấm điện thoại."
+c37,positive,khen thật,"Quản trò duyên dáng quá, mấy cụ tám mươi cũng đòi lên chơi."
+d1,negative,mỉa mai,"Đỉnh của chóp luôn, bánh cuốn nguội ngắt mà nước chấm có con ruồi."
+d2,negative,mỉa mai,"Mua cái đồng hồ để đúng giờ, ai dè mỗi ngày nó chậm một tiếng, thảnh thơi hẳn."
+d3,negative,mỉa mai,"Vâng, lỗi tại khách hết, tại khách dám đòi hàng còn hạn."
+d4,negative,mỉa mai,Thôi thì coi như góp tiền xây nhà cho chủ tiệm.
+d5,negative,mỉa mai,Chắc phim này làm cho người mất ngủ kinh niên.
+d6,negative,mỉa mai,"Được cái wifi miễn phí, nối vào thì mạng nhà mình cũng mất theo."
+d7,negative,mỉa mai,"Hai triệu cho một đêm ngủ cùng đàn muỗi, rẻ chán."
+d8,negative,mỉa mai,"Chúc shop sớm phá kỷ lục giao nhầm, năm lần rồi, cố lên."
+d9,negative,mỉa mai,Hóa ra năm sao là đếm số sao nhìn thấy qua lỗ thủng trên mái.
+d10,negative,mỉa mai,"Đi cưới mà tưởng đi thi chịu đói, mười hai giờ trưa chưa thấy đĩa lạc."
+d11,negative,mỉa mai,"Nhân viên tư vấn giỏi thật, tư vấn một hồi mình bỏ ý định mua luôn."
+d12,negative,mỉa mai,Cái nắp chai này thử thách bản lĩnh đàn ông ghê.
+d13,positive,khen thật,Tính ghé năm phút thôi mà ngồi tới lúc quán tắt đèn mới chịu về.
+d14,positive,khen thật,Mua cho mình mà giờ phải chia lịch với vợ mới được dùng.
+d15,positive,khen thật,"Hồi đầu chê bé, xài rồi mới thấy vừa khít cái bếp nhà mình."
+d16,positive,khen thật,"Tưởng đồ rẻ tiền dùng tạm, ai ngờ ba cái Tết rồi vẫn ngon ơ."
+d17,positive,khen thật,Con bé khó tính nhất nhà mà cũng gật gù xin thêm bát nữa.
+d18,positive,khen thật,Mưa tầm tã mà anh giao hàng vẫn bọc hai lớp nilon cho khỏi ướt.
+d19,positive,khen thật,Khổ nỗi ngon quá nên cái bụng nó to ra.
+d20,positive,khen thật,Đóng trang cuối mà mình còn ngẩn người tới tối.
+d21,positive,khen thật,"Trả giá cho vui, ai ngờ cô bán hàng bớt thật, còn dúi thêm nắm rau thơm."
+d22,positive,khen thật,Đêm đầu nằm nệm này chồng mình quên cả đặt báo thức.
+d23,positive,khen ngầm,Bà cụ bán xôi thấy mình học sinh nên chỉ lấy nửa tiền.
+d24,positive,khen ngầm,Chủ nhật nào ghé cũng phải đợi có người đứng lên mới có chỗ ngồi.
+d25,positive,khen ngầm,Bố vợ dùng thử một hôm rồi dặn mua luôn cho ông một cái.
+d26,positive,khen ngầm,Khuy áo dự phòng được khâu sẵn bên trong vạt.
+d27,positive,khen ngầm,Đưa hai đứa nhỏ theo mà cô phụ quán trông giúp cho mẹ ăn.
+d28,positive,khen ngầm,Tắt máy lạnh rồi mà căn phòng vẫn mát tới sáng.
+d29,positive,khen ngầm,Nghỉ dạy bốn năm rồi mà lứa học trò cũ vẫn rủ nhau về thăm thầy.
+d30,positive,khen ngầm,Sữa để ngoài quên cất mà tối uống vẫn không sao.
+d31,positive,khen ngầm,"Mình gõ sai địa chỉ mà họ vẫn chuyển lại giúp, không thu phí."
+d32,positive,khen ngầm,Xem tới tập cuối rồi lại mở từ tập một.
+d33,positive,khen ngầm,"Cháu mình đeo cái cặp này đi học, chẳng còn kêu mỏi vai."
+d34,positive,khen ngầm,"Ở trọ đây sáu năm, ra trường rồi vẫn chưa muốn chuyển."
+d35,positive,khen ngầm,Một thìa thôi mà cả nồi canh dậy mùi.
+d36,positive,khen ngầm,Mẹ mình không biết chữ mà tự gọi video được cho cháu.
+d37,positive,khen ngầm,Sáng ra thấy túi quà treo ở cửa kèm mẩu giấy xin lỗi vì đêm qua ồn.
+d38,positive,khen ngầm,Vừa đăng bán được nửa ngày đã có người tới đặt cọc.
+d39,negative,chê ngầm,"Mặc một buổi, cổ đỏ rần lên thành vệt."
+d40,negative,chê ngầm,"Bấm gọi nhân viên bốn lần, lần nào cũng có người gật đầu rồi đi mất."
+d41,negative,chê ngầm,Khăn trải giường có hai sợi tóc dài.
+d42,negative,chê ngầm,"Ghế mới ngồi hôm trước, hôm sau phải kê cục gạch."
+d43,negative,chê ngầm,"Tới quầy thì được chỉ sang quầy khác, sang quầy khác lại bị chỉ về."
+d44,negative,chê ngầm,Cả đám ăn xong nhìn nhau rồi rủ đi kiếm bát mì.
+d45,negative,chê ngầm,Suốt dọc đường bác tài cứ cúi xuống bấm điện thoại.
+d46,negative,chê ngầm,Mở hộp ra thấy có vân tay với vết trầy sẵn.
+d47,negative,chê ngầm,Con bé về lớp mới được một tuần thì nằng nặc đòi nghỉ.
+d48,negative,chê ngầm,Bảng ghi tám chục mà lúc trả tiền thành trăm hai.
+d49,negative,chê ngầm,Vừa ký hợp đồng thuê xong thì chủ đăng tin bán nhà.
+d50,negative,chê ngầm,"Ở được hai hôm mà điện thoại, máy tính lúc nào cũng đỏ vạch pin vì ổ cắm lỏng."
+d51,negative,chê ngầm,Phải đứng nép vào tường mới mở được cửa nhà vệ sinh.
+d52,negative,chê ngầm,Cắn miếng đầu đã phải nhè ra giấy.
+d53,negative,chê ngầm,Người ngồi sau gác chân lên thành ghế mình suốt buổi mà chẳng ai nhắc.
+d54,negative,chê ngầm,Rút tiền ra thì máy nuốt luôn cái thẻ.
+d55,neutral,kể sự việc,"Bếp có hai lò, lò bên trái dùng ga."
+d56,neutral,kể sự việc,"Mình đặt cỡ L, bạn cùng phòng đặt cỡ M."
+d57,neutral,kể sự việc,"Lớp học buổi tối, mỗi tuần ba hôm."
+d58,neutral,kể sự việc,Từ nhà mình ra bến xe chừng hai cây số.
+d59,neutral,kể sự việc,Gói này gồm bữa sáng và xe đưa ra ga.
+d60,neutral,kể sự việc,"Anh trai mình làm bên xây dựng, chị dâu dạy tiểu học."
+d61,neutral,kể sự việc,Đơn này mình trả bằng ví điện tử.
+d62,neutral,kể sự việc,Triển lãm kéo dài tới hết tháng ba.
+d63,neutral,kể sự việc,Điện thoại mình để ngôn ngữ tiếng Anh.
+d64,neutral,kể sự việc,"Trưa nay cơ quan có họp, chiều mới về."
+d65,neutral,kể sự việc,"Quạt có ba nấc, kèm điều khiển."
+d66,neutral,kể sự việc,Hai chị em sinh cách nhau bốn tuổi.
+d67,neutral,kể sự việc,"Bài hát này phát hành năm ngoái, dài bốn phút."
+d68,neutral,kể sự việc,"Xe đỗ ở cổng số hai, biển màu vàng."
+d69,positive,hai vế,Giao trễ một hôm nhưng hàng đúng ý từng chi tiết.
+d70,positive,hai vế,"Nước dùng hơi mặn mà thịt bò tươi, lần sau dặn quán nhạt đi là chuẩn."
+d71,positive,hai vế,"Máy to và nặng, đổi lại chơi game cả ngày không giật."
+d72,positive,hai vế,Leo dốc mỏi rã chân nhưng lên tới đỉnh thì quên hết mệt.
+d73,positive,hai vế,"Truyện mở đầu lê thê, qua chương ba là không dứt ra được."
+d74,positive,hai vế,"Phòng không có thang máy, được cái chủ nhà xách đồ giúp tận nơi."
+d75,negative,hai vế,"Nhìn thì sang, sờ vào mới biết toàn nhựa mỏng."
+d76,negative,hai vế,Chủ quán vui tính nhưng đồ ăn thì hôm sống hôm khê.
+d77,negative,hai vế,"Giá mềm thật, đổi lại dùng tới tuần thứ hai là bong hết lớp sơn."
+d78,negative,hai vế,"Vị trí đẹp, tiếc là nhà vệ sinh bốc mùi ra tận sảnh."
+d79,negative,hai vế,"Lúc mua ngọt xớt, lúc cần đổi thì không ai nghe máy."
+d80,negative,hai vế,"Ảnh chụp ban ngày nét, tối đến là nhòe nhoẹt."
+d81,positive,khen ngầm,Mình vừa ký được hợp đồng đầu tiên trong đời.
+d82,positive,khen ngầm,Hôm nay con gái mình được cô giáo gọi lên bảng khen trước lớp.
+d83,positive,khen ngầm,"Đứa bạn ở xa về, hai đứa ngồi nói chuyện tới sáng."
+d84,positive,khen ngầm,Vườn rau sau nhà năm nay lên xanh mướt.
+d85,positive,khen ngầm,Sáng nay ngủ dậy thấy hết sốt.
+d86,positive,khen ngầm,Được bạn cùng phòng nấu cho bát cháo lúc ốm.
+d87,positive,khen ngầm,Bố mình cai được thuốc lá ba tháng rồi.
+d88,positive,khen ngầm,Vợ chồng mình vừa trả xong khoản vay mua nhà.
+d89,positive,khen ngầm,Mẹ gọi điện báo lúa năm nay trúng mùa.
+d90,positive,khen ngầm,Tháng này để dành được gấp đôi tháng trước.
+d91,positive,khen ngầm,Thằng em mình đậu vào trường chuyên của tỉnh.
+d92,positive,khen ngầm,Lần đầu tiên nấu phở mà cả nhà ăn sạch nồi.
+d93,negative,chê ngầm,"Thằng út ho suốt đêm, chẳng ai chợp mắt được."
+d94,negative,chê ngầm,"Mưa lớn, nước tràn vào nhà tới đầu gối."
+d95,negative,chê ngầm,Sáng ra dắt xe thì thấy thủng cả hai lốp.
+d96,negative,chê ngầm,Bị chuyển sang ca đêm mà không ai báo trước.
+d97,negative,chê ngầm,Áo trắng giặt chung bị lem màu hết.
+d98,negative,chê ngầm,Con chó nhà mình bị xe đụng hôm qua.
+d99,negative,chê ngầm,Đường trước nhà đào lên rồi để đó nửa năm.
+d100,negative,chê ngầm,Mình vừa bị mất việc tuần trước.
+d101,negative,chê ngầm,Chuyến bay bị hủy vào phút chót.
+d102,negative,chê ngầm,Học cả tháng mà vào phòng thi quên sạch.
+d103,negative,chê ngầm,Bị khách bùng bốn mươi suất cơm trưa.
+d104,negative,chê ngầm,Bạn thân mượn tiền rồi chặn số mình.
+d105,neutral,kể sự việc,"Tiệm mở cửa từ bảy giờ, chủ nhật nghỉ."
+d106,neutral,kể sự việc,Sạc đầy thì đèn chuyển sang màu xanh.
+d107,neutral,kể sự việc,"Shop gửi hàng qua bưu điện, ba ngày sau mình nhận."
+d108,neutral,kể sự việc,Cuối tháng mình về ngoại dự đám giỗ.
+d109,neutral,kể sự việc,Mình mua cái này để tặng sinh nhật bạn.
+d110,neutral,kể sự việc,Nhà mình ở gần bưu điện huyện.
+d111,neutral,kể sự việc,Thứ hai tuần sau lớp học chuyển sang phòng B203.
+d112,neutral,kể sự việc,Mình đổi sang gói cước tháng này.
+d113,neutral,kể sự việc,Mình đang phân vân giữa màu xanh và màu xám.
+d114,neutral,kể sự việc,"Chung cư có ba tòa, mỗi tòa hai mươi tầng."
+d115,positive,khen ngầm,Bé uống không kêu đắng.
+d116,positive,khen ngầm,Từ ngày đổi mạng hiếm khi bị rớt cuộc gọi.
+d117,positive,khen ngầm,Tiền điện tháng này không tăng dù bật máy lạnh suốt.
+d118,positive,khen ngầm,Giày mới mà đi không đau chân.
+d119,positive,khen ngầm,Chưa thấy ai phàn nàn gì về quán này.
+d120,positive,khen ngầm,Bớt hẳn mùi ẩm mốc trong tủ.
+d121,positive,khen ngầm,Máy chạy cả ngày mà không nóng.
+d122,positive,khen ngầm,Không hề chật như mình tưởng.
+d123,negative,chê ngầm,Đợi hơn tiếng đồng hồ mới có món.
+d124,negative,chê ngầm,Màu ngoài đời không giống ảnh lắm.
+d125,negative,chê ngầm,Bài giảng không dễ theo chút nào.
+d126,negative,chê ngầm,"Ăn cũng được, có điều hơi ít thịt."
+d127,negative,chê ngầm,Vải không dày như quảng cáo.
+d128,negative,chê ngầm,Nghe giới thiệu thì hay mà dùng chẳng thấy khác gì.
+d129,negative,chê ngầm,Máy này nghe nhạc thì thiếu tiếng trầm.
+d130,negative,chê ngầm,Lần sau chắc mình không ghé nữa.
+d131,positive,hai vế,"Trà đậm, ghế êm, ngồi cả buổi không ai đuổi."
+d132,positive,hai vế,Hơi xa trung tâm nhưng bù lại rất yên tĩnh.
+d133,positive,hai vế,Cô chủ ít nói nhưng món nào cũng làm kỹ.
+d134,positive,hai vế,Đắt thật nhưng xứng đáng từng đồng.

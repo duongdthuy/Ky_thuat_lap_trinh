@@ -1,0 +1,12 @@
+﻿Nguồn,Lĩnh vực,Nhãn,Train,Dev,Test,negative,neutral,positive
+UIT-ViSFD,Điện thoại,người gán,7761,1110,2224,4006,1257,5832
+UIT-ViSD4SA (vế câu),Điện thoại,người gán,17965,2700,5763,10377,2023,14028
+SA-VLSP2016,Công nghệ,người gán,3904,499,508,1647,1667,1597
+AIVIVN-2019,Mua sắm trực tuyến,người gán,12279,1582,1594,6760,0,8695
+VLSP2018-Nhà hàng,Ẩm thực – nhà hàng,người gán,2908,1289,500,215,323,4159
+VLSP2018-Khách sạn,Khách sạn – du lịch,người gán,2939,1982,600,938,537,4046
+UIT-VSFC,Giáo dục,người gán,11281,1570,3156,7459,641,7907
+UIT-VSMEC,Mạng xã hội,người gán,5269,654,654,3343,1288,1946
+Tiki (số sao),Mua sắm trực tuyến,"yếu (số sao, điểm)",52954,2924,3199,7678,2684,48715
+Điện Máy Xanh (số sao),Điện máy – gia dụng,"yếu (số sao, điểm)",18698,881,1101,4366,2044,14270
+NTC-SCV,Ẩm thực – nhà hàng,"yếu (số sao, điểm)",29962,9995,9993,24327,2,25621

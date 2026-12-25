@@ -1,0 +1,227 @@
+{
+ "file": "data/vi_du_mot_cau.csv",
+ "sentences": 1,
+ "rows": [
+  {
+   "generate": 20000,
+   "space": 766511,
+   "seconds": 51.3,
+   "accepted": true,
+   "chosen": "Cân bằng",
+   "best_epoch": 2,
+   "n_para": 300,
+   "para_before": 0.9633333333333334,
+   "para_after": 0.98,
+   "dev_before": 0.7496809461034118,
+   "dev_after": 0.7478933064041088,
+   "para_by_method": {
+    "trai_nghia": {
+     "n": 107,
+     "old": 105,
+     "new": 105
+    },
+    "dong_nghia": {
+     "n": 102,
+     "old": 102,
+     "new": 102
+    },
+    "bo_tu_khoa": {
+     "n": 18,
+     "old": 11,
+     "new": 16
+    },
+    "khong_dau": {
+     "n": 41,
+     "old": 39,
+     "new": 39
+    },
+    "ngu_canh": {
+     "n": 5,
+     "old": 5,
+     "new": 5
+    },
+    "dien_dat": {
+     "n": 27,
+     "old": 27,
+     "new": 27
+    }
+   },
+   "runs": [
+    {
+     "name": "Thận trọng",
+     "params": {
+      "user_weight": 3.0,
+      "gen_weight": 0.05,
+      "l2sp": 3e-05
+     },
+     "best_epoch": 2,
+     "stopped": "học đủ 100 epoch"
+    },
+    {
+     "name": "Cân bằng",
+     "params": {
+      "user_weight": 5.0,
+      "gen_weight": 0.15,
+      "l2sp": 1e-05
+     },
+     "best_epoch": 2,
+     "stopped": "học đủ 100 epoch"
+    },
+    {
+     "name": "Mạnh",
+     "params": {
+      "user_weight": 5.0,
+      "gen_weight": 0.2,
+      "l2sp": 3e-06
+     },
+     "best_epoch": 2,
+     "stopped": "học đủ 100 epoch"
+    }
+   ]
+  },
+  {
+   "generate": 100000,
+   "space": 766511,
+   "seconds": 87.0,
+   "accepted": true,
+   "chosen": "Cân bằng",
+   "best_epoch": 5,
+   "n_para": 300,
+   "para_before": 0.9566666666666667,
+   "para_after": 0.9733333333333334,
+   "dev_before": 0.7496809461034118,
+   "dev_after": 0.7496432067250595,
+   "para_by_method": {
+    "khong_dau": {
+     "n": 48,
+     "old": 46,
+     "new": 46
+    },
+    "trai_nghia": {
+     "n": 80,
+     "old": 75,
+     "new": 79
+    },
+    "dong_nghia": {
+     "n": 132,
+     "old": 129,
+     "new": 129
+    },
+    "dien_dat": {
+     "n": 35,
+     "old": 35,
+     "new": 35
+    },
+    "bo_tu_khoa": {
+     "n": 5,
+     "old": 2,
+     "new": 3
+    }
+   },
+   "runs": [
+    {
+     "name": "Thận trọng",
+     "params": {
+      "user_weight": 3.0,
+      "gen_weight": 0.05,
+      "l2sp": 3e-05
+     },
+     "best_epoch": 17,
+     "stopped": "học đủ 100 epoch"
+    },
+    {
+     "name": "Cân bằng",
+     "params": {
+      "user_weight": 5.0,
+      "gen_weight": 0.15,
+      "l2sp": 1e-05
+     },
+     "best_epoch": 5,
+     "stopped": "học đủ 100 epoch"
+    },
+    {
+     "name": "Mạnh",
+     "params": {
+      "user_weight": 5.0,
+      "gen_weight": 0.2,
+      "l2sp": 3e-06
+     },
+     "best_epoch": 1,
+     "stopped": "học đủ 100 epoch"
+    }
+   ]
+  },
+  {
+   "generate": 200000,
+   "space": 766511,
+   "seconds": 154.5,
+   "accepted": true,
+   "chosen": "Cân bằng",
+   "best_epoch": 11,
+   "n_para": 300,
+   "para_before": 0.9566666666666667,
+   "para_after": 0.9833333333333333,
+   "dev_before": 0.7496809461034118,
+   "dev_after": 0.7499211591312052,
+   "para_by_method": {
+    "khong_dau": {
+     "n": 65,
+     "old": 61,
+     "new": 64
+    },
+    "trai_nghia": {
+     "n": 76,
+     "old": 70,
+     "new": 73
+    },
+    "dong_nghia": {
+     "n": 124,
+     "old": 123,
+     "new": 124
+    },
+    "dien_dat": {
+     "n": 31,
+     "old": 31,
+     "new": 31
+    },
+    "bo_tu_khoa": {
+     "n": 4,
+     "old": 2,
+     "new": 3
+    }
+   },
+   "runs": [
+    {
+     "name": "Thận trọng",
+     "params": {
+      "user_weight": 3.0,
+      "gen_weight": 0.05,
+      "l2sp": 3e-05
+     },
+     "best_epoch": 2,
+     "stopped": "học đủ 100 epoch"
+    },
+    {
+     "name": "Cân bằng",
+     "params": {
+      "user_weight": 5.0,
+      "gen_weight": 0.15,
+      "l2sp": 1e-05
+     },
+     "best_epoch": 11,
+     "stopped": "học đủ 100 epoch"
+    },
+    {
+     "name": "Mạnh",
+     "params": {
+      "user_weight": 5.0,
+      "gen_weight": 0.2,
+      "l2sp": 3e-06
+     },
+     "best_epoch": 1,
+     "stopped": "học đủ 100 epoch"
+    }
+   ]
+  }
+ ]
+}

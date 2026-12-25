@@ -1,0 +1,6 @@
+SA-VLSP2016 - binh luan ve san pham cong nghe (tinhte.vn, vnexpress.net, Facebook)
+Linh vuc: cong nghe. 5.100 binh luan (1.700 moi nhan). Chia 80/10/10 (train/dev/test) theo nhan, seed 42.
+Nguon tai: https://github.com/doanbk/Sentiment-Analysis-VLSP2016-BaseML (data/positive.txt, negative.txt, neutral.txt).
+Trich dan: N. T. M. Huyen et al., "VLSP Shared Task: Sentiment Analysis," Journal of Computer
+Science and Cybernetics, vol. 34, no. 4, pp. 295-310, 2018.
+Dieu khoan: du lieu VLSP chi dung cho muc dich nghien cuu.

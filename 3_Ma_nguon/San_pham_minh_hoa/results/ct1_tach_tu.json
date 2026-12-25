@@ -1,0 +1,182 @@
+{
+  "Âm tiết (không tách)": {
+    "precision": 0.6937288013278488,
+    "recall": 0.8221861101607937,
+    "f1": 0.752514775529375,
+    "correct": 9613,
+    "predicted": 13857,
+    "gold": 11692,
+    "vtb_seconds": 0.002899079001508653,
+    "sentences_per_second": 275949.7066425881,
+    "comments_per_second": 119654.71866419431,
+    "char_mismatch": 0
+  },
+  "Maximum Matching (thuận)": {
+    "precision": 0.9277733083042817,
+    "recall": 0.8877009921313719,
+    "f1": 0.9072948992525897,
+    "correct": 10379,
+    "predicted": 11187,
+    "gold": 11692,
+    "vtb_seconds": 0.019059776001085993,
+    "sentences_per_second": 41973.21101540844,
+    "comments_per_second": 18964.667630315573,
+    "char_mismatch": 0
+  },
+  "Maximum Matching (nghịch)": {
+    "precision": 0.9342034686214912,
+    "recall": 0.8937735203557988,
+    "f1": 0.913541393478451,
+    "correct": 10450,
+    "predicted": 11186,
+    "gold": 11692,
+    "vtb_seconds": 0.019021020001673605,
+    "sentences_per_second": 42058.73291388213,
+    "comments_per_second": 18144.998609169466,
+    "char_mismatch": 0
+  },
+  "Quy hoạch động (cải tiến)": {
+    "precision": 0.9672074260432029,
+    "recall": 0.9535579883681149,
+    "f1": 0.9603342090529308,
+    "correct": 11149,
+    "predicted": 11527,
+    "gold": 11692,
+    "vtb_seconds": 0.047833303000516025,
+    "sentences_per_second": 16724.74928171633,
+    "comments_per_second": 5922.3253162405135,
+    "char_mismatch": 0
+  },
+  "underthesea (CRF)": {
+    "precision": 0.9594327460249248,
+    "recall": 0.9547553882996921,
+    "f1": 0.9570883525528358,
+    "correct": 11163,
+    "predicted": 11635,
+    "gold": 11692,
+    "vtb_seconds": 0.4199487190016953,
+    "sentences_per_second": 1904.99450004697,
+    "comments_per_second": 810.7255839335772,
+    "char_mismatch": 2
+  },
+  "pyvi (CRF)": {
+    "precision": 0.9707880434782609,
+    "recall": 0.9777625726992816,
+    "f1": 0.9742628259757968,
+    "correct": 11432,
+    "predicted": 11776,
+    "gold": 11692,
+    "vtb_seconds": 0.1282802770001581,
+    "sentences_per_second": 6236.344500558056,
+    "comments_per_second": 2846.460464757124,
+    "char_mismatch": 0
+  },
+  "_pos": {
+    "underthesea": {
+      "segmentation_f1": 0.9570883525528358,
+      "joint_f1": 0.8866120804218288,
+      "tag_accuracy": 0.9263638806772373,
+      "seconds": 1.510142385999643
+    },
+    "pyvi": {
+      "segmentation_f1": 0.9742628259757968,
+      "joint_f1": 0.8925345150843701,
+      "tag_accuracy": 0.91611266620014,
+      "seconds": 0.3657698969982448
+    }
+  },
+  "_dp_tuning": {
+    "grid": [
+      {
+        "alpha": 0.005,
+        "title_min_count": 10,
+        "dev_f1": 0.9377668025804476
+      },
+      {
+        "alpha": 0.005,
+        "title_min_count": 20,
+        "dev_f1": 0.9391617500574668
+      },
+      {
+        "alpha": 0.005,
+        "title_min_count": 40,
+        "dev_f1": 0.9403062299982753
+      },
+      {
+        "alpha": 0.005,
+        "title_min_count": 80,
+        "dev_f1": 0.9401594725139922
+      },
+      {
+        "alpha": 0.01,
+        "title_min_count": 10,
+        "dev_f1": 0.9398311588641596
+      },
+      {
+        "alpha": 0.01,
+        "title_min_count": 20,
+        "dev_f1": 0.9412306806182202
+      },
+      {
+        "alpha": 0.01,
+        "title_min_count": 40,
+        "dev_f1": 0.9423786109403811
+      },
+      {
+        "alpha": 0.01,
+        "title_min_count": 80,
+        "dev_f1": 0.942231955891111
+      },
+      {
+        "alpha": 0.02,
+        "title_min_count": 10,
+        "dev_f1": 0.9389332051898125
+      },
+      {
+        "alpha": 0.02,
+        "title_min_count": 20,
+        "dev_f1": 0.9402419556478757
+      },
+      {
+        "alpha": 0.02,
+        "title_min_count": 40,
+        "dev_f1": 0.941278331473429
+      },
+      {
+        "alpha": 0.02,
+        "title_min_count": 80,
+        "dev_f1": 0.9411311895002213
+      },
+      {
+        "alpha": 0.05,
+        "title_min_count": 10,
+        "dev_f1": 0.9319391928389537
+      },
+      {
+        "alpha": 0.05,
+        "title_min_count": 20,
+        "dev_f1": 0.9332483978071191
+      },
+      {
+        "alpha": 0.05,
+        "title_min_count": 40,
+        "dev_f1": 0.9342859901515883
+      },
+      {
+        "alpha": 0.05,
+        "title_min_count": 80,
+        "dev_f1": 0.9341368254336153
+      }
+    ],
+    "best": {
+      "alpha": 0.01,
+      "title_min_count": 40,
+      "dev_f1": 0.9423786109403811
+    }
+  },
+  "_dp_ablation": {
+    "Chỉ quy hoạch động": 0.956018021883716,
+    "+ gộp số": 0.957553864017546,
+    "+ gộp tên riêng (đầy đủ)": 0.9603342090529308
+  }
+}

@@ -1,0 +1,511 @@
+{
+  "truoc": {
+    "dev_all_avg": 0.7099549117815485,
+    "dev_gold_avg": 0.7027284283458624,
+    "dev": [
+      {
+        "source": "UIT-ViSFD",
+        "domain": "Điện thoại",
+        "weak": false,
+        "n": 1110,
+        "macro_f1": 0.7281005261153967,
+        "accuracy": 0.8045045045045045
+      },
+      {
+        "source": "UIT-ViSD4SA (vế câu)",
+        "domain": "Điện thoại",
+        "weak": false,
+        "n": 2700,
+        "macro_f1": 0.7772593444756052,
+        "accuracy": 0.8766666666666667
+      },
+      {
+        "source": "SA-VLSP2016",
+        "domain": "Công nghệ",
+        "weak": false,
+        "n": 499,
+        "macro_f1": 0.670055744727973,
+        "accuracy": 0.6653306613226453
+      },
+      {
+        "source": "AIVIVN-2019",
+        "domain": "Mua sắm trực tuyến",
+        "weak": false,
+        "n": 1582,
+        "macro_f1": 0.8649961558530829,
+        "accuracy": 0.8286978508217446
+      },
+      {
+        "source": "VLSP2018-Nhà hàng",
+        "domain": "Ẩm thực – nhà hàng",
+        "weak": false,
+        "n": 1289,
+        "macro_f1": 0.5797905110152355,
+        "accuracy": 0.8324282389449186
+      },
+      {
+        "source": "VLSP2018-Khách sạn",
+        "domain": "Khách sạn – du lịch",
+        "weak": false,
+        "n": 1982,
+        "macro_f1": 0.6244585987316873,
+        "accuracy": 0.8087790110998991
+      },
+      {
+        "source": "UIT-VSFC",
+        "domain": "Giáo dục",
+        "weak": false,
+        "n": 1570,
+        "macro_f1": 0.7506459964498219,
+        "accuracy": 0.8866242038216561
+      },
+      {
+        "source": "UIT-VSMEC",
+        "domain": "Mạng xã hội",
+        "weak": false,
+        "n": 654,
+        "macro_f1": 0.6265205493980966,
+        "accuracy": 0.6529051987767585
+      },
+      {
+        "source": "Tiki (số sao)",
+        "domain": "Mua sắm trực tuyến",
+        "weak": true,
+        "n": 2924,
+        "macro_f1": 0.615040730611513,
+        "accuracy": 0.813953488372093
+      },
+      {
+        "source": "Điện Máy Xanh (số sao)",
+        "domain": "Điện máy – gia dụng",
+        "weak": true,
+        "n": 881,
+        "macro_f1": 0.6892465578772894,
+        "accuracy": 0.8024971623155505
+      },
+      {
+        "source": "NTC-SCV",
+        "domain": "Ẩm thực – nhà hàng",
+        "weak": true,
+        "n": 9995,
+        "macro_f1": 0.8833893143413316,
+        "accuracy": 0.8570285142571286
+      }
+    ],
+    "test_all_avg": 0.710428961273209,
+    "test_gold_avg": 0.7092845607766329,
+    "test": [
+      {
+        "source": "UIT-ViSFD",
+        "domain": "Điện thoại",
+        "weak": false,
+        "n": 2224,
+        "macro_f1": 0.7339421087434009,
+        "accuracy": 0.8151978417266187
+      },
+      {
+        "source": "UIT-ViSD4SA (vế câu)",
+        "domain": "Điện thoại",
+        "weak": false,
+        "n": 5763,
+        "macro_f1": 0.7854940490624593,
+        "accuracy": 0.8776678813118167
+      },
+      {
+        "source": "SA-VLSP2016",
+        "domain": "Công nghệ",
+        "weak": false,
+        "n": 508,
+        "macro_f1": 0.6624049715469122,
+        "accuracy": 0.65748031496063
+      },
+      {
+        "source": "AIVIVN-2019",
+        "domain": "Mua sắm trực tuyến",
+        "weak": false,
+        "n": 1594,
+        "macro_f1": 0.8983645956551944,
+        "accuracy": 0.8670012547051443
+      },
+      {
+        "source": "VLSP2018-Nhà hàng",
+        "domain": "Ẩm thực – nhà hàng",
+        "weak": false,
+        "n": 500,
+        "macro_f1": 0.6013068338978748,
+        "accuracy": 0.886
+      },
+      {
+        "source": "VLSP2018-Khách sạn",
+        "domain": "Khách sạn – du lịch",
+        "weak": false,
+        "n": 600,
+        "macro_f1": 0.6166351162621375,
+        "accuracy": 0.8183333333333334
+      },
+      {
+        "source": "UIT-VSFC",
+        "domain": "Giáo dục",
+        "weak": false,
+        "n": 3156,
+        "macro_f1": 0.7208491310281576,
+        "accuracy": 0.8745247148288974
+      },
+      {
+        "source": "UIT-VSMEC",
+        "domain": "Mạng xã hội",
+        "weak": false,
+        "n": 654,
+        "macro_f1": 0.6552796800169268,
+        "accuracy": 0.6850152905198776
+      },
+      {
+        "source": "Tiki (số sao)",
+        "domain": "Mua sắm trực tuyến",
+        "weak": true,
+        "n": 3199,
+        "macro_f1": 0.591387615705485,
+        "accuracy": 0.814316974054392
+      },
+      {
+        "source": "Điện Máy Xanh (số sao)",
+        "domain": "Điện máy – gia dụng",
+        "weak": true,
+        "n": 1101,
+        "macro_f1": 0.6608328950430179,
+        "accuracy": 0.7774750227066304
+      },
+      {
+        "source": "NTC-SCV",
+        "domain": "Ẩm thực – nhà hàng",
+        "weak": true,
+        "n": 9993,
+        "macro_f1": 0.8882215770437327,
+        "accuracy": 0.8642049434604223
+      }
+    ],
+    "check_set": {
+      "n": 58,
+      "correct": 56,
+      "accuracy": 0.9655172413793104,
+      "macro_f1": 0.9493348166689843,
+      "wrong": [
+        {
+          "text": "Mai mình đi Đà Lạt",
+          "label": "neutral",
+          "pred": "positive"
+        },
+        {
+          "text": "Khóa học có 20 buổi, học vào tối thứ 3",
+          "label": "neutral",
+          "pred": "negative"
+        }
+      ]
+    },
+    "clause_check_set": {
+      "n": 70,
+      "correct": 64,
+      "accuracy": 0.9142857142857143,
+      "macro_f1": 0.8961980548187446,
+      "wrong": [
+        {
+          "text": "mình đặt phòng hai đêm",
+          "label": "neutral",
+          "pred": "negative"
+        },
+        {
+          "text": "khóa học kéo dài 10 tuần",
+          "label": "neutral",
+          "pred": "negative"
+        },
+        {
+          "text": "đơn hàng gồm hai sản phẩm",
+          "label": "neutral",
+          "pred": "positive"
+        },
+        {
+          "text": "mình dùng được ba ngày",
+          "label": "neutral",
+          "pred": "positive"
+        },
+        {
+          "text": "mình đi cùng gia đình",
+          "label": "neutral",
+          "pred": "positive"
+        },
+        {
+          "text": "shop ở quận 3",
+          "label": "neutral",
+          "pred": "positive"
+        }
+      ]
+    }
+  },
+  "sau": {
+    "dev_all_avg": 0.7112676061017363,
+    "dev_gold_avg": 0.7043181224550848,
+    "dev": [
+      {
+        "source": "UIT-ViSFD",
+        "domain": "Điện thoại",
+        "weak": false,
+        "n": 1110,
+        "macro_f1": 0.7519559580960339,
+        "accuracy": 0.8243243243243243
+      },
+      {
+        "source": "UIT-ViSD4SA (vế câu)",
+        "domain": "Điện thoại",
+        "weak": false,
+        "n": 2700,
+        "macro_f1": 0.7670678735381545,
+        "accuracy": 0.8692592592592593
+      },
+      {
+        "source": "SA-VLSP2016",
+        "domain": "Công nghệ",
+        "weak": false,
+        "n": 499,
+        "macro_f1": 0.6689337107249552,
+        "accuracy": 0.6633266533066132
+      },
+      {
+        "source": "AIVIVN-2019",
+        "domain": "Mua sắm trực tuyến",
+        "weak": false,
+        "n": 1582,
+        "macro_f1": 0.8726160117365576,
+        "accuracy": 0.8337547408343868
+      },
+      {
+        "source": "VLSP2018-Nhà hàng",
+        "domain": "Ẩm thực – nhà hàng",
+        "weak": false,
+        "n": 1289,
+        "macro_f1": 0.5954264398584562,
+        "accuracy": 0.8440651667959659
+      },
+      {
+        "source": "VLSP2018-Khách sạn",
+        "domain": "Khách sạn – du lịch",
+        "weak": false,
+        "n": 1982,
+        "macro_f1": 0.6328502051728306,
+        "accuracy": 0.8062563067608476
+      },
+      {
+        "source": "UIT-VSFC",
+        "domain": "Giáo dục",
+        "weak": false,
+        "n": 1570,
+        "macro_f1": 0.7427139972464788,
+        "accuracy": 0.8821656050955414
+      },
+      {
+        "source": "UIT-VSMEC",
+        "domain": "Mạng xã hội",
+        "weak": false,
+        "n": 654,
+        "macro_f1": 0.6029807832672123,
+        "accuracy": 0.6207951070336392
+      },
+      {
+        "source": "Tiki (số sao)",
+        "domain": "Mua sắm trực tuyến",
+        "weak": true,
+        "n": 2924,
+        "macro_f1": 0.620582895879203,
+        "accuracy": 0.8190834473324213
+      },
+      {
+        "source": "Điện Máy Xanh (số sao)",
+        "domain": "Điện máy – gia dụng",
+        "weak": true,
+        "n": 881,
+        "macro_f1": 0.6897821791488771,
+        "accuracy": 0.8059023836549376
+      },
+      {
+        "source": "NTC-SCV",
+        "domain": "Ẩm thực – nhà hàng",
+        "weak": true,
+        "n": 9995,
+        "macro_f1": 0.8790336124503411,
+        "accuracy": 0.8456228114057028
+      }
+    ],
+    "test_all_avg": 0.7138692088504108,
+    "test_gold_avg": 0.7110275164567987,
+    "test": [
+      {
+        "source": "UIT-ViSFD",
+        "domain": "Điện thoại",
+        "weak": false,
+        "n": 2224,
+        "macro_f1": 0.7539661488152117,
+        "accuracy": 0.829136690647482
+      },
+      {
+        "source": "UIT-ViSD4SA (vế câu)",
+        "domain": "Điện thoại",
+        "weak": false,
+        "n": 5763,
+        "macro_f1": 0.7834063598768833,
+        "accuracy": 0.8747180288044422
+      },
+      {
+        "source": "SA-VLSP2016",
+        "domain": "Công nghệ",
+        "weak": false,
+        "n": 508,
+        "macro_f1": 0.6646380318442012,
+        "accuracy": 0.6594488188976378
+      },
+      {
+        "source": "AIVIVN-2019",
+        "domain": "Mua sắm trực tuyến",
+        "weak": false,
+        "n": 1594,
+        "macro_f1": 0.9004869777804065,
+        "accuracy": 0.8657465495608532
+      },
+      {
+        "source": "VLSP2018-Nhà hàng",
+        "domain": "Ẩm thực – nhà hàng",
+        "weak": false,
+        "n": 500,
+        "macro_f1": 0.6253448708301982,
+        "accuracy": 0.906
+      },
+      {
+        "source": "VLSP2018-Khách sạn",
+        "domain": "Khách sạn – du lịch",
+        "weak": false,
+        "n": 600,
+        "macro_f1": 0.6086692231692817,
+        "accuracy": 0.81
+      },
+      {
+        "source": "UIT-VSFC",
+        "domain": "Giáo dục",
+        "weak": false,
+        "n": 3156,
+        "macro_f1": 0.7198085990986458,
+        "accuracy": 0.8678707224334601
+      },
+      {
+        "source": "UIT-VSMEC",
+        "domain": "Mạng xã hội",
+        "weak": false,
+        "n": 654,
+        "macro_f1": 0.6318999202395615,
+        "accuracy": 0.6620795107033639
+      },
+      {
+        "source": "Tiki (số sao)",
+        "domain": "Mua sắm trực tuyến",
+        "weak": true,
+        "n": 3199,
+        "macro_f1": 0.6060853340041895,
+        "accuracy": 0.8243201000312598
+      },
+      {
+        "source": "Điện Máy Xanh (số sao)",
+        "domain": "Điện máy – gia dụng",
+        "weak": true,
+        "n": 1101,
+        "macro_f1": 0.6753888652963559,
+        "accuracy": 0.7892824704813806
+      },
+      {
+        "source": "NTC-SCV",
+        "domain": "Ẩm thực – nhà hàng",
+        "weak": true,
+        "n": 9993,
+        "macro_f1": 0.8828669663995838,
+        "accuracy": 0.8519963974782347
+      }
+    ],
+    "check_set": {
+      "n": 58,
+      "correct": 56,
+      "accuracy": 0.9655172413793104,
+      "macro_f1": 0.9493348166689843,
+      "wrong": [
+        {
+          "text": "Mai mình đi Đà Lạt",
+          "label": "neutral",
+          "pred": "positive"
+        },
+        {
+          "text": "Khóa học có 20 buổi, học vào tối thứ 3",
+          "label": "neutral",
+          "pred": "negative"
+        }
+      ]
+    },
+    "clause_check_set": {
+      "n": 70,
+      "correct": 64,
+      "accuracy": 0.9142857142857143,
+      "macro_f1": 0.9011781609195402,
+      "wrong": [
+        {
+          "text": "shop giao hàng hơi lâu",
+          "label": "negative",
+          "pred": "neutral"
+        },
+        {
+          "text": "mình đặt phòng hai đêm",
+          "label": "neutral",
+          "pred": "negative"
+        },
+        {
+          "text": "khóa học kéo dài 10 tuần",
+          "label": "neutral",
+          "pred": "negative"
+        },
+        {
+          "text": "mình dùng được ba ngày",
+          "label": "neutral",
+          "pred": "positive"
+        },
+        {
+          "text": "phim chiếu lúc 9 giờ tối",
+          "label": "neutral",
+          "pred": "negative"
+        },
+        {
+          "text": "shop ở quận 3",
+          "label": "neutral",
+          "pred": "positive"
+        }
+      ]
+    }
+  },
+  "test_khac_nhau": 1432,
+  "test_n": 29292,
+  "bat_dong": {
+    "mau": 110,
+    "kho_xac_dinh": 7,
+    "n": 103,
+    "truoc": 31,
+    "sau": 50,
+    "ca_hai_sai": 22,
+    "nhan_goc": 78,
+    "nhan_yeu": {
+      "n": 30,
+      "truoc": 8,
+      "sau": 17,
+      "ca_hai_sai": 5,
+      "nhan_goc": 19
+    },
+    "nguoi_gan": {
+      "n": 73,
+      "truoc": 23,
+      "sau": 33,
+      "ca_hai_sai": 17,
+      "nhan_goc": 59
+    }
+  }
+}

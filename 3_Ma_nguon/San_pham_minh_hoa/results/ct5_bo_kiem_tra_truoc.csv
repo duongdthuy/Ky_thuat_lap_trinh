@@ -1,0 +1,286 @@
+﻿text,label,phenomenon,pred,right
+Sáng nay mình đi chợ mua hai cân cam.,neutral,kể sự việc,negative,False
+Cửa hàng mở cửa từ 8 giờ sáng đến 10 giờ tối.,neutral,kể sự việc,neutral,True
+Chiều mai cả lớp có lịch thi môn Toán cao cấp.,neutral,kể sự việc,positive,False
+"Máy nặng 1,4 kg, màn hình 14 inch.",neutral,kể sự việc,neutral,True
+Tôi vừa đổi số điện thoại mới.,neutral,kể sự việc,neutral,True
+Chuyến tàu SE3 khởi hành lúc 19 giờ 30.,neutral,kể sự việc,neutral,True
+Anh ấy làm việc ở Đà Nẵng được ba năm.,neutral,kể sự việc,positive,False
+"Hộp gồm máy, sạc, cáp và sách hướng dẫn.",neutral,kể sự việc,neutral,True
+"Mình đặt hàng hôm thứ hai, thứ tư nhận được.",neutral,kể sự việc,neutral,True
+"Quán nằm trên đường Trần Phú, đối diện bưu điện.",neutral,kể sự việc,neutral,True
+Con mèo nhà tôi năm nay bốn tuổi.,neutral,kể sự việc,neutral,True
+Tuần sau công ty chuyển văn phòng lên tầng 12.,neutral,kể sự việc,neutral,True
+"Sách dày 320 trang, do nhà xuất bản Trẻ phát hành.",neutral,kể sự việc,negative,False
+Hôm qua trời mưa từ chiều đến tối.,neutral,kể sự việc,positive,False
+Mẹ tôi nấu canh chua cá lóc cho bữa tối.,neutral,kể sự việc,neutral,True
+Phòng có hai giường đơn và một bàn làm việc.,neutral,kể sự việc,neutral,True
+Em đang học năm thứ hai ngành Kế toán.,neutral,kể sự việc,negative,False
+Đơn hàng gồm ba áo sơ mi và một quần jean.,neutral,kể sự việc,neutral,True
+"Phim dài 125 phút, chiếu từ ngày 20 tháng 12.",neutral,kể sự việc,neutral,True
+Tôi dùng iPhone từ năm 2015 đến nay.,neutral,kể sự việc,neutral,True
+Ngày mai tôi sẽ ra ngân hàng làm lại thẻ.,neutral,kể sự việc,neutral,True
+Shop có chi nhánh ở Cầu Giấy và Hà Đông.,neutral,kể sự việc,positive,False
+Ứng dụng có hai phiên bản cho Android và iOS.,neutral,kể sự việc,neutral,True
+Bố mình về hưu từ tháng trước.,neutral,kể sự việc,neutral,True
+Lớp học bắt đầu lúc 7 giờ và kết thúc lúc 9 giờ rưỡi.,neutral,kể sự việc,negative,False
+Mình mua chiếc xe này của một người quen ở Bắc Ninh.,neutral,kể sự việc,neutral,True
+Bác sĩ hẹn tái khám vào thứ sáu tuần sau.,neutral,kể sự việc,neutral,True
+Giá niêm yết là 250 nghìn một hộp.,neutral,kể sự việc,neutral,True
+Vừa nãy có người gọi điện hỏi địa chỉ nhà.,neutral,kể sự việc,neutral,True
+Cả nhóm ngồi ở bàn gần cửa sổ.,neutral,kể sự việc,neutral,True
+Tôi để chìa khóa trên bàn rồi.,neutral,kể sự việc,positive,False
+Thứ bảy này nhà mình có giỗ ông nội.,neutral,kể sự việc,neutral,True
+"Chiếc áo màu xanh, chất vải cotton.",neutral,kể sự việc,neutral,True
+Trận đấu diễn ra lúc 21 giờ trên sân Mỹ Đình.,neutral,kể sự việc,neutral,True
+"Cô giáo giao bài tập chương ba, hạn nộp là chủ nhật.",neutral,kể sự việc,negative,False
+Hai đứa gặp nhau lần đầu ở thư viện trường.,neutral,kể sự việc,negative,False
+Khách sạn có 45 phòng và một bãi đỗ xe.,neutral,kể sự việc,neutral,True
+Mình chuyển khoản cho chị lúc 9 giờ rồi nhé.,neutral,kể sự việc,neutral,True
+Nhà tôi cách trường khoảng hai cây số.,neutral,kể sự việc,neutral,True
+"Pin 5000 mAh, sạc qua cổng USB-C.",neutral,kể sự việc,neutral,True
+Em gái tôi cắt tóc ngắn từ tuần trước.,neutral,kể sự việc,neutral,True
+Anh shipper gọi lúc 11 giờ trưa.,neutral,kể sự việc,neutral,True
+Xe buýt số 32 chạy tuyến Giáp Bát – Nhổn.,neutral,kể sự việc,positive,False
+Tối nay cả nhà ăn cơm ở nhà bà ngoại.,neutral,kể sự việc,neutral,True
+Họ dọn đến khu này từ năm ngoái.,neutral,kể sự việc,neutral,True
+Buổi họp chuyển sang 2 giờ chiều.,neutral,kể sự việc,neutral,True
+Tôi đang đợi thang máy ở tầng một.,neutral,kể sự việc,neutral,True
+Gói cước gồm 4 GB mỗi ngày trong 30 ngày.,neutral,kể sự việc,positive,False
+Mình order một trà đào và một bạc xỉu.,neutral,kể sự việc,neutral,True
+Trường tổ chức khai giảng vào ngày 5 tháng 9.,neutral,kể sự việc,neutral,True
+"Chị ấy tên Lan, quê ở Nghệ An.",neutral,kể sự việc,positive,False
+"Lần trước mình mua size M, lần này mua size L.",neutral,kể sự việc,negative,False
+"Đội mình gồm năm người, hai nam ba nữ.",neutral,kể sự việc,neutral,True
+Tôi gửi hồ sơ qua bưu điện sáng thứ ba.,neutral,kể sự việc,neutral,True
+"Thuốc uống ngày hai lần, sau bữa ăn.",neutral,kể sự việc,negative,False
+Vé vào cổng 40 nghìn một người.,neutral,kể sự việc,negative,False
+Cậu ấy ngồi cạnh tôi hồi lớp 10.,neutral,kể sự việc,neutral,True
+Mai mình đi Đà Lạt với gia đình.,neutral,kể sự việc,positive,False
+Nước sôi ở 100 độ C.,neutral,kể sự việc,neutral,True
+Con sông này chảy qua ba tỉnh.,neutral,kể sự việc,neutral,True
+"Giỏi quá, hẹn ba lần thì trễ cả ba.",negative,mỉa mai,negative,True
+"Dịch vụ tuyệt vời ghê, gọi cả buổi sáng không ai bắt máy.",negative,mỉa mai,neutral,False
+Cảm ơn shop đã cho mình biết thế nào là hàng giả.,negative,mỉa mai,neutral,False
+"Nhanh thật đấy, đặt từ tháng trước mà tháng này vẫn chưa thấy đâu.",negative,mỉa mai,neutral,False
+"Máy xịn lắm, mới bóc hộp đã không lên nguồn.",negative,mỉa mai,neutral,False
+"Đúng là khách sạn 5 sao, gián chạy khắp phòng.",negative,mỉa mai,negative,True
+Phục vụ chu đáo đến mức khách phải tự đi lấy bát đũa.,negative,mỉa mai,positive,False
+"Chất lượng quá cơ, giặt một nước thành giẻ lau.",negative,mỉa mai,neutral,False
+Phim hay đến nỗi cả rạp ngủ gật.,negative,mỉa mai,negative,True
+"Tài thật, sửa một lỗi đẻ ra mười lỗi.",negative,mỉa mai,negative,True
+"Ngon xuất sắc luôn, ăn xong cả nhà đau bụng.",negative,mỉa mai,positive,False
+Wifi nhanh như rùa bò.,negative,mỉa mai,neutral,False
+Mười điểm cho sự vô trách nhiệm.,negative,mỉa mai,negative,True
+"Khen cho nhân viên, hỏi câu nào cũng lắc đầu.",negative,mỉa mai,neutral,False
+Đẹp như trong ảnh… nếu nhắm mắt lại.,negative,mỉa mai,positive,False
+"Ừ thì bền, bền được đúng hai ngày.",negative,mỉa mai,positive,False
+"Tiết kiệm pin lắm, sáng sạc đầy trưa đã tắt nguồn.",negative,mỉa mai,negative,True
+"Hay nhỉ, trừ tiền xong là im luôn.",negative,mỉa mai,negative,True
+"Quá chuyên nghiệp, giao nhầm hàng rồi bắt khách tự đi đổi.",negative,mỉa mai,negative,True
+"Thời đại 4.0 mà nộp cái đơn phải photo năm bản, hiện đại thật.",negative,mỉa mai,neutral,False
+Cảm ơn vì đã làm hỏng cả chuyến đi của gia đình tôi.,negative,mỉa mai,positive,False
+"Phòng view biển, nhìn ra toàn thấy tường.",negative,mỉa mai,negative,True
+"Ưu đãi khủng ghê, giảm hẳn một nghìn đồng.",negative,mỉa mai,positive,False
+"App mượt mà lắm, bấm nút nào cũng đứng hình.",negative,mỉa mai,positive,False
+"Cứ chờ đi, kiếp sau chắc nhận được hàng.",negative,mỉa mai,neutral,False
+Thầy dạy dễ hiểu tới mức cả lớp không ai hiểu gì.,negative,mỉa mai,positive,False
+"Đồ ăn nóng hổi, nguội ngắt từ bao giờ.",negative,mỉa mai,neutral,False
+"Sạch sẽ quá, bụi dày cả phân trên bàn.",negative,mỉa mai,positive,False
+"Bảo hành tận tâm ghê, đem đến lần nào cũng bảo do người dùng.",negative,mỉa mai,negative,True
+"Hàng hiệu có khác, mới đi hai hôm đã bong đế.",negative,mỉa mai,negative,True
+"Siêu phẩm đây rồi, vừa mở lên đã nóng như cái bàn là.",negative,mỉa mai,negative,True
+Làm ăn uy tín thế này bảo sao vắng khách.,negative,mỉa mai,negative,True
+"Quá hời, bỏ năm trăm nghìn mua về một cục chặn giấy.",negative,mỉa mai,negative,True
+"Yên tĩnh lắm, nửa đêm còn nghe khoan tường.",negative,mỉa mai,positive,False
+Đỉnh cao của sự lừa đảo là đây chứ đâu.,negative,mỉa mai,positive,False
+"Công nhận shop có tâm, gửi thiếu hàng mà không nói một lời.",negative,mỉa mai,negative,True
+Nhân viên niềm nở đến độ không thèm ngẩng mặt lên.,negative,mỉa mai,positive,False
+"Vinh dự quá, trả tiền để được nghe quát.",negative,mỉa mai,negative,True
+"Bác sĩ khám kỹ thật, chưa ngồi ấm chỗ đã kê đơn xong.",negative,mỉa mai,positive,False
+"Mua về để ngắm chứ dùng thì chịu, quá xuất sắc.",negative,mỉa mai,neutral,False
+"Xe êm ái lắm, về tới nhà rã rời cả xương.",negative,mỉa mai,positive,False
+"Tốc độ ánh sáng, load một trang mất năm phút.",negative,mỉa mai,negative,True
+"Giá rẻ bất ngờ, bất ngờ vì đắt gấp đôi chỗ khác.",negative,mỉa mai,negative,True
+"Lịch sự ghê cơ, cúp máy ngang khi khách đang nói.",negative,mỉa mai,negative,True
+"Ôi tuyệt, lại mất điện đúng lúc nộp bài.",negative,mỉa mai,positive,False
+Chắc phải mua thêm cái quạt để làm mát cho cái điện thoại này.,negative,mỉa mai,positive,False
+"Tư vấn nhiệt tình lắm, nhiệt tình đến lúc chuyển tiền xong thôi.",negative,mỉa mai,positive,False
+"Thông minh thật, nhà vệ sinh thì để ngay cạnh bếp.",negative,mỉa mai,positive,False
+"Kem chống nắng xịn, bôi xong đen hơn trước.",negative,mỉa mai,neutral,False
+"Đúng là tiền nào của nấy, tiền triệu mà của thì vứt đi.",negative,mỉa mai,negative,True
+"Hay lắm, lại delay, lần thứ tư trong tháng rồi đấy.",negative,mỉa mai,positive,False
+Món này mà gọi là đặc sản thì mì gói nhà tôi là cao lương mỹ vị.,negative,mỉa mai,neutral,False
+"Nghe giới thiệu thì hoành tráng, mua về mới thấy mình giàu trí tưởng tượng.",negative,mỉa mai,neutral,False
+"Tiện lợi ghê, muốn hủy gói thì phải ra tận trụ sở.",negative,mỉa mai,positive,False
+"Sang chảnh quá, ly nước lọc cũng tính năm mươi nghìn.",negative,mỉa mai,positive,False
+"Chống nước kiểu gì mà dính tí mưa đã tèo, giỏi thật.",negative,mỉa mai,negative,True
+"Đội ngũ hỗ trợ 24/7, nhắn từ hôm kia chưa thấy trả lời.",negative,mỉa mai,negative,True
+"Quà tặng giá trị ghê, một cái móc khóa gãy.",negative,mỉa mai,negative,True
+"Cô ấy thân thiện lắm, chào ba câu không đáp một câu.",negative,mỉa mai,neutral,False
+Chúc mừng shop đã mất thêm một khách hàng.,negative,mỉa mai,negative,True
+Mới dùng được bốn hôm đã phải mang đi bảo hành.,negative,chê ngầm,negative,True
+Gọi tổng đài sáu lần không lần nào có người nghe.,negative,chê ngầm,neutral,False
+Ăn được hai miếng thì bỏ.,negative,chê ngầm,negative,True
+Đợi hơn một tiếng mới có món.,negative,chê ngầm,negative,True
+Đây là lần đầu và cũng là lần cuối tôi đến đây.,negative,chê ngầm,negative,True
+Nửa đêm phải gọi lễ tân xin đổi phòng.,negative,chê ngầm,negative,True
+Xem được mười lăm phút thì tắt.,negative,chê ngầm,neutral,False
+Mở hộp ra thấy máy có vết xước và dấu vân tay.,negative,chê ngầm,negative,True
+Về nhà phải giặt lại ba lần mới dám mặc.,negative,chê ngầm,negative,True
+Vừa thanh toán xong thì tài khoản bị khóa.,negative,chê ngầm,negative,True
+Con bé mặc vào là gãi suốt.,negative,chê ngầm,neutral,False
+Đi được nửa đường thì xe chết máy.,negative,chê ngầm,negative,True
+Cả buổi học thầy chỉ đọc slide.,negative,chê ngầm,negative,True
+Hỏi giá thì được bảo tự xem trên web.,negative,chê ngầm,neutral,False
+Mười một giờ đêm hàng xóm vẫn hát karaoke.,negative,chê ngầm,negative,True
+Phải khởi động lại máy mỗi ngày vài lần.,negative,chê ngầm,negative,True
+Bữa sáng chỉ có trứng và bánh mì suốt ba ngày.,negative,chê ngầm,positive,False
+Ghi là size L mà mặc như size S.,negative,chê ngầm,negative,True
+Nhận hàng xong gọi lại thì số máy không liên lạc được.,negative,chê ngầm,negative,True
+Tôi đã gỡ ứng dụng sau năm phút.,negative,chê ngầm,neutral,False
+Uống xong tối đó mất ngủ luôn.,negative,chê ngầm,negative,True
+Khách vào mười phút chưa ai hỏi gọi món gì.,negative,chê ngầm,neutral,False
+Nói là da thật mà đốt lên có mùi nhựa.,negative,chê ngầm,negative,True
+Đến nơi mới biết phòng đã cho người khác thuê.,negative,chê ngầm,negative,True
+"Khóa học quảng cáo 30 buổi, học đến buổi 12 thì dừng.",negative,chê ngầm,negative,True
+"Nước chảy nhỏ giọt, tắm mất cả tiếng.",negative,chê ngầm,negative,True
+Sạc cả đêm sáng dậy vẫn 40 phần trăm.,negative,chê ngầm,neutral,False
+Hai lần đến đều thấy đóng cửa dù ghi là mở cả tuần.,negative,chê ngầm,negative,True
+"Cơm còn sượng, thịt thì nhai mãi không nuốt được.",negative,chê ngầm,negative,True
+Bạn tôi bảo lần sau chọn chỗ khác.,negative,chê ngầm,neutral,False
+Đã ba tuần mà tiền hoàn vẫn chưa về.,negative,chê ngầm,negative,True
+Giày đi một buổi là phồng cả gót.,negative,chê ngầm,negative,True
+Nằm xem mà phải tua liên tục.,negative,chê ngầm,negative,True
+Quần về tới tay thì đường chỉ đã tuột.,negative,chê ngầm,negative,True
+Mang ra tiệm người ta bảo hàng dựng.,negative,chê ngầm,negative,True
+Trời nóng 38 độ mà điều hòa chỉ có gió.,negative,chê ngầm,neutral,False
+Cuối cùng tôi phải tự đi lấy hàng ở kho.,negative,chê ngầm,negative,True
+Trẻ con vừa chơi hôm trước hôm sau đã rơi bánh xe.,negative,chê ngầm,neutral,False
+Ba người ăn mà bụng vẫn đói.,negative,chê ngầm,neutral,False
+Hết phim khán giả ngồi nhìn nhau không hiểu gì.,negative,chê ngầm,negative,True
+Dùng bốn năm rồi chưa phải sửa lần nào.,positive,khen ngầm,positive,True
+Tuần nào cả nhà cũng ra đây ăn.,positive,khen ngầm,positive,True
+Vừa ăn xong đã muốn gọi thêm phần nữa.,positive,khen ngầm,positive,True
+Xem một mạch đến ba giờ sáng.,positive,khen ngầm,neutral,False
+"Đặt buổi sáng, chiều đã có hàng.",positive,khen ngầm,positive,True
+"Con mình trước ghét toán, giờ ngày nào cũng đòi đi học.",positive,khen ngầm,negative,False
+"Mua một cái dùng thử, hôm sau quay lại lấy thêm ba cái.",positive,khen ngầm,positive,True
+Ngủ một giấc tới sáng luôn.,positive,khen ngầm,neutral,False
+Ai tới nhà cũng hỏi mua bộ bàn ghế này ở đâu.,positive,khen ngầm,neutral,False
+Sạc một lần dùng hai ngày.,positive,khen ngầm,positive,True
+"Quên ví ở quán, hôm sau quay lại nhân viên vẫn giữ giúp.",positive,khen ngầm,positive,True
+Đọc xong cuốn này tôi mua luôn mấy cuốn còn lại của tác giả.,positive,khen ngầm,negative,False
+Bát phở hết sạch không còn giọt nước.,positive,khen ngầm,negative,False
+Rơi từ bàn xuống đất mà không hề hấn gì.,positive,khen ngầm,neutral,False
+Hết tuần trăng mật hai vợ chồng vẫn chưa muốn về.,positive,khen ngầm,negative,False
+Nhờ khóa này mà em đỗ IELTS 7.0.,positive,khen ngầm,neutral,False
+Đứng xếp hàng 30 phút vẫn thấy đáng.,positive,khen ngầm,positive,True
+Năm sau chắc chắn mình lại đặt phòng ở đây.,positive,khen ngầm,positive,True
+Mẹ mình khó tính mà cũng gật đầu.,positive,khen ngầm,negative,False
+"Có lần máy trục trặc, kỹ thuật viên đến ngay trong buổi tối.",positive,khen ngầm,negative,False
+Đã giới thiệu cho ba người bạn cùng mua.,positive,khen ngầm,positive,True
+Từ ngày dùng loại này da hết mụn hẳn.,positive,khen ngầm,positive,True
+Chơi game cả buổi máy vẫn mát.,positive,khen ngầm,positive,True
+Hết phim cả rạp đứng dậy vỗ tay.,positive,khen ngầm,positive,True
+Giặt chục lần màu vẫn như mới.,positive,khen ngầm,positive,True
+Đôi giày theo mình qua ba mùa mưa rồi.,positive,khen ngầm,neutral,False
+Bé nhà mình ăn hai bát liền.,positive,khen ngầm,positive,True
+Hỏi gì cũng được trả lời trong vòng một phút.,positive,khen ngầm,neutral,False
+Đang lo trễ chuyến bay thì tài xế đưa đến sớm 20 phút.,positive,khen ngầm,negative,False
+Gửi xe quên lấy vé mà các bác vẫn nhớ mặt.,positive,khen ngầm,neutral,False
+Cô giáo ở lại cuối giờ giảng thêm cho từng bạn.,positive,khen ngầm,neutral,False
+"Mình đã xóa mấy app khác, giờ chỉ dùng app này.",positive,khen ngầm,neutral,False
+Về quê ai cũng xin địa chỉ để đặt.,positive,khen ngầm,neutral,False
+Lần thứ năm mình quay lại đây.,positive,khen ngầm,neutral,False
+"Thấy đồ hộp bị móp, shop gửi ngay cái khác không cần trả lại.",positive,khen ngầm,negative,False
+"san pham rat tot, dong goi can than",positive,không dấu,positive,True
+"nhan vien nhiet tinh, se quay lai",positive,không dấu,positive,True
+mon an ngon ma gia lai re,positive,không dấu,positive,True
+"may chay muot, pin dung ca ngay",positive,không dấu,positive,True
+"phong sach se, view dep",positive,không dấu,positive,True
+"giao hang nhanh, shop than thien",positive,không dấu,positive,True
+"phim hay, dien vien dien tot",positive,không dấu,positive,True
+"thay day de hieu, bai tap vua suc",positive,không dấu,positive,True
+minh rat hai long voi dich vu o day,positive,không dấu,positive,True
+"chat vai mem, mac mat",positive,không dấu,positive,True
+"ung dung de dung, giao dien dep",positive,không dấu,positive,True
+"quan yen tinh, hop de hoc bai",positive,không dấu,positive,True
+"chup anh net, man hinh sang",positive,không dấu,positive,True
+"gia ca hop ly, do an tuoi",positive,không dấu,positive,True
+bac si kham ky va tu van tan tam,positive,không dấu,positive,True
+"xe chay em, tiet kiem xang",positive,không dấu,positive,True
+dang tien lam moi nguoi a,positive,không dấu,positive,True
+"cam on shop, hang dep nhu hinh",positive,không dấu,positive,True
+"tuyet voi, minh se gioi thieu cho ban be",positive,không dấu,positive,True
+"kem thom, da do kho han",positive,không dấu,positive,True
+"giao hang cham qua, goi mai khong nghe may",negative,không dấu,negative,True
+"may nong, hay bi do",negative,không dấu,negative,True
+"hang khong giong hinh, that vong",negative,không dấu,negative,True
+nhan vien thai do loi lom,negative,không dấu,negative,True
+do an nguoi ngat ma con man,negative,không dấu,negative,True
+"phong hoi, ga giuong ban",negative,không dấu,negative,True
+moi mua hom qua da hong,negative,không dấu,negative,True
+pin tut nhanh kinh khung,negative,không dấu,negative,True
+"phim do, xem phi tien",negative,không dấu,negative,True
+"app loi lien tuc, dang nhap khong duoc",negative,không dấu,negative,True
+"ao mong, duong may au",negative,không dấu,negative,True
+gia dat ma chat luong kem,negative,không dấu,negative,True
+cho hon mot tieng chua co mon,negative,không dấu,negative,True
+"thay giang kho hieu, noi qua nhanh",negative,không dấu,negative,True
+"mang yeu, xem video giat lag",negative,không dấu,negative,True
+"khong nen mua, phi tien",negative,không dấu,negative,True
+"shop lua dao, nhan tien xong chan so",negative,không dấu,negative,True
+"giay di dau chan, keo bong",negative,không dấu,negative,True
+"am thanh re, loa nho",negative,không dấu,negative,True
+toi khong hai long chut nao,negative,không dấu,negative,True
+mai minh di da lat,neutral,không dấu,positive,False
+shop mo cua den may gio vay,neutral,không dấu,neutral,True
+may nay co may mau,neutral,không dấu,neutral,True
+hom nay thu ba,neutral,không dấu,neutral,True
+toi dang hoc o thu vien,neutral,không dấu,negative,False
+san pham gom mot than may va mot cu sac,neutral,không dấu,neutral,True
+cho minh hoi con size 40 khong,neutral,không dấu,neutral,True
+chieu nay lop minh hoc phong 302,neutral,không dấu,negative,False
+minh moi dat hang sang nay,neutral,không dấu,positive,False
+xe buyt so 8 co di qua benh vien khong,neutral,không dấu,neutral,True
+bao gio co hang lai vay shop,neutral,không dấu,neutral,True
+nha toi o gan cho,neutral,không dấu,neutral,True
+cuon sach nay 200 trang,neutral,không dấu,negative,False
+anh ay lam ky su,neutral,không dấu,neutral,True
+toi chuyen khoan roi nhe,neutral,không dấu,neutral,True
+hop gom sac va tai nghe,neutral,không dấu,neutral,True
+cuoi tuan nay ban ranh khong,neutral,không dấu,neutral,True
+ve xem phim 90 nghin,neutral,không dấu,positive,False
+em nam nay hoc lop 9,neutral,không dấu,neutral,True
+may nang gan hai ky,neutral,không dấu,neutral,True
+"Tuyệt vời, giao hàng nhanh, đóng gói cẩn thận.",positive,đối chứng,positive,True
+"Cảm ơn shop, hàng đẹp y hình.",positive,đối chứng,positive,True
+"Giỏi thật, sửa mười phút là xong.",positive,đối chứng,positive,True
+"Dịch vụ tuyệt vời, gọi là có người nghe ngay.",positive,đối chứng,positive,True
+"Khách sạn 5 sao có khác, phòng sạch bong.",positive,đối chứng,neutral,False
+Phim hay đến nỗi mình xem lại lần hai.,positive,đối chứng,positive,True
+"Máy xịn lắm, dùng ba năm vẫn mượt.",positive,đối chứng,positive,True
+"Nhanh thật đấy, sáng đặt chiều có.",positive,đối chứng,positive,True
+"Hay lắm, cả nhà đều thích.",positive,đối chứng,positive,True
+"Khen nhân viên, hỏi gì cũng tận tình chỉ dẫn.",positive,đối chứng,positive,True
+"Công nhận shop có tâm, tặng kèm cả quà cho bé.",positive,đối chứng,positive,True
+"Bền thật, rơi mấy lần vẫn chạy tốt.",positive,đối chứng,positive,True
+Mười điểm cho sự chu đáo.,positive,đối chứng,positive,True
+Phục vụ chu đáo đến mức nhớ cả món mình hay gọi.,positive,đối chứng,positive,True
+"Chất lượng quá, giặt máy vẫn không phai.",positive,đối chứng,neutral,False
+"Đội ngũ hỗ trợ 24/7, nhắn là có người trả lời.",positive,đối chứng,neutral,False
+"Đợi có năm phút là có món, quá nhanh.",positive,đối chứng,neutral,False
+"Pin tốt, dùng hai ngày mới phải sạc.",positive,đối chứng,positive,True
+Chúc shop ngày càng đông khách.,positive,đối chứng,positive,True
+Cảm ơn bác sĩ đã chữa khỏi cho mẹ tôi.,positive,đối chứng,positive,True
+"Nhân viên thái độ, giao hàng chậm.",negative,đối chứng,negative,True
+"Quá tệ, không bao giờ quay lại.",negative,đối chứng,negative,True
+"Máy lỗi liên tục, bực mình.",negative,đối chứng,negative,True
+"Đồ ăn dở, giá lại cao.",negative,đối chứng,negative,True
+"Phòng bẩn, có mùi ẩm mốc.",negative,đối chứng,negative,True
+Thất vọng về chất lượng dịch vụ.,negative,đối chứng,negative,True
+"Giảng viên dạy chán, nói nhỏ.",negative,đối chứng,negative,True
+"Vải thô, mặc ngứa.",negative,đối chứng,negative,True
+"Phim nhạt, diễn viên đơ.",negative,đối chứng,negative,True
+"Ứng dụng quảng cáo quá nhiều, khó chịu.",negative,đối chứng,negative,True

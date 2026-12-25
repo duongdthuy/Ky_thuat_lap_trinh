@@ -1,0 +1,7 @@
+UIT-ViSD4SA - 35.396 cum tu mang y kien (span) tren 11.122 binh luan dien thoai, moi cum co khia canh va cuc tinh
+Dung de day mo hinh phan loai cam xuc cua tung ve/cum tu (phuc vu chuc nang "Xem" theo tung ve).
+Tap cua moi cum tu lay theo tap cua binh luan goc trong UIT-ViSFD (cung bo binh luan) de tranh ro ri du lieu.
+Nguon tai: https://github.com/kimkim00/UIT-ViSD4SA (data/train.jsonl, dev.jsonl, test.jsonl).
+Trich dan: K. N. T. Thanh, S. H. Khai, P. P. Huynh, L. C. Luc, D. V. Nguyen, K. V. Nguyen,
+"Span Detection for Aspect-Based Sentiment Analysis in Vietnamese," PACLIC 35, 2021, pp. 318-328.
+Dieu khoan: chi dung cho muc dich nghien cuu (theo nhom tac gia).

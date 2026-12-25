@@ -1,0 +1,516 @@
+{
+  "label_stats": {
+    "train": {
+      "positive": 4086,
+      "negative": 2750,
+      "neutral": 950
+    },
+    "dev": {
+      "positive": 596,
+      "negative": 376,
+      "neutral": 140
+    },
+    "test": {
+      "positive": 1130,
+      "negative": 831,
+      "neutral": 263
+    }
+  },
+  "star_agreement": 0.7374324788820369,
+  "preprocess_seconds": {
+    "Âm tiết": 8.323468962998959,
+    "Maximum Matching": 3.634164569000859,
+    "QHĐ (cải tiến)": 5.328733925998677,
+    "underthesea": 22.8878764330002,
+    "pyvi": 8.479906216000018,
+    "N-gram ký tự": 2.753148333998979
+  },
+  "results": [
+    {
+      "representation": "Âm tiết",
+      "classifier": "Naive Bayes",
+      "params": {
+        "alpha": 0.1
+      },
+      "dev_macro_f1": 0.6233746303024407,
+      "accuracy": 0.8259892086330936,
+      "macro_f1": 0.6259726033020501,
+      "per_class_f1": {
+        "negative": 0.8465011286681715,
+        "neutral": 0.132890365448505,
+        "positive": 0.8985263157894737
+      },
+      "macro_f1_ci95": [
+        0.6059873095051286,
+        0.6477867274706544
+      ],
+      "fit_seconds": 0.4432734210004128,
+      "predict_ms_per_1000": 42.512720324012015,
+      "n_features": 24872
+    },
+    {
+      "representation": "Âm tiết",
+      "classifier": "Hồi quy logistic",
+      "params": {
+        "C": 1.0
+      },
+      "dev_macro_f1": 0.7528635232903814,
+      "accuracy": 0.8237410071942446,
+      "macro_f1": 0.7303758832974993,
+      "per_class_f1": {
+        "negative": 0.8566413107080164,
+        "neutral": 0.4380610412926391,
+        "positive": 0.8964252978918423
+      },
+      "macro_f1_ci95": [
+        0.7071799922300624,
+        0.7498523209251281
+      ],
+      "fit_seconds": 1.3649327359999006,
+      "predict_ms_per_1000": 65.22605800331175,
+      "n_features": 24872
+    },
+    {
+      "representation": "Âm tiết",
+      "classifier": "SVM tuyến tính",
+      "params": {
+        "C": 0.3
+      },
+      "dev_macro_f1": 0.7252556912935115,
+      "accuracy": 0.8462230215827338,
+      "macro_f1": 0.7200067157257126,
+      "per_class_f1": {
+        "negative": 0.8676888131743328,
+        "neutral": 0.3752969121140142,
+        "positive": 0.9170344218887908
+      },
+      "macro_f1_ci95": [
+        0.6958162139975649,
+        0.7420772274542404
+      ],
+      "fit_seconds": 0.7680769139988115,
+      "predict_ms_per_1000": 60.511660071922876,
+      "n_features": 24872
+    },
+    {
+      "representation": "Maximum Matching",
+      "classifier": "Naive Bayes",
+      "params": {
+        "alpha": 0.1
+      },
+      "dev_macro_f1": 0.6325961065080791,
+      "accuracy": 0.8237410071942446,
+      "macro_f1": 0.6207313171075347,
+      "per_class_f1": {
+        "negative": 0.8457655636567583,
+        "neutral": 0.12040133779264214,
+        "positive": 0.8960270498732037
+      },
+      "macro_f1_ci95": [
+        0.6023892623074247,
+        0.6424296094075317
+      ],
+      "fit_seconds": 0.6869398839990026,
+      "predict_ms_per_1000": 61.64562050340831,
+      "n_features": 24370
+    },
+    {
+      "representation": "Maximum Matching",
+      "classifier": "Hồi quy logistic",
+      "params": {
+        "C": 1.0
+      },
+      "dev_macro_f1": 0.7643911702685308,
+      "accuracy": 0.8264388489208633,
+      "macro_f1": 0.7325492726115881,
+      "per_class_f1": {
+        "negative": 0.8581354950781702,
+        "neutral": 0.4408014571948998,
+        "positive": 0.8987108655616943
+      },
+      "macro_f1_ci95": [
+        0.709760796162646,
+        0.7536061215774735
+      ],
+      "fit_seconds": 1.0899333540000953,
+      "predict_ms_per_1000": 53.86264703240891,
+      "n_features": 24370
+    },
+    {
+      "representation": "Maximum Matching",
+      "classifier": "SVM tuyến tính",
+      "params": {
+        "C": 1.0
+      },
+      "dev_macro_f1": 0.7297600266003328,
+      "accuracy": 0.8426258992805755,
+      "macro_f1": 0.7078326095859281,
+      "per_class_f1": {
+        "negative": 0.8677309007981756,
+        "neutral": 0.3405275779376499,
+        "positive": 0.9152393500219587
+      },
+      "macro_f1_ci95": [
+        0.6831942465153721,
+        0.7305932126558097
+      ],
+      "fit_seconds": 0.7576115390002087,
+      "predict_ms_per_1000": 43.71612050340282,
+      "n_features": 24370
+    },
+    {
+      "representation": "QHĐ (cải tiến)",
+      "classifier": "Naive Bayes",
+      "params": {
+        "alpha": 0.1
+      },
+      "dev_macro_f1": 0.6342129295140789,
+      "accuracy": 0.8201438848920863,
+      "macro_f1": 0.6143561602240818,
+      "per_class_f1": {
+        "negative": 0.842753217683268,
+        "neutral": 0.10738255033557047,
+        "positive": 0.8929327126534067
+      },
+      "macro_f1_ci95": [
+        0.5958156949917762,
+        0.6348157823246717
+      ],
+      "fit_seconds": 0.842779544998848,
+      "predict_ms_per_1000": 80.7952365108485,
+      "n_features": 24323
+    },
+    {
+      "representation": "QHĐ (cải tiến)",
+      "classifier": "Hồi quy logistic",
+      "params": {
+        "C": 1.0
+      },
+      "dev_macro_f1": 0.7613682228388082,
+      "accuracy": 0.825089928057554,
+      "macro_f1": 0.7307474517324547,
+      "per_class_f1": {
+        "negative": 0.8573092603377985,
+        "neutral": 0.436036036036036,
+        "positive": 0.8988970588235294
+      },
+      "macro_f1_ci95": [
+        0.7086273723429334,
+        0.7506205864638917
+      ],
+      "fit_seconds": 1.2370685080004478,
+      "predict_ms_per_1000": 48.79853956805268,
+      "n_features": 24323
+    },
+    {
+      "representation": "QHĐ (cải tiến)",
+      "classifier": "SVM tuyến tính",
+      "params": {
+        "C": 0.1
+      },
+      "dev_macro_f1": 0.7364809377500556,
+      "accuracy": 0.8385791366906474,
+      "macro_f1": 0.7127832272509901,
+      "per_class_f1": {
+        "negative": 0.8602029312288614,
+        "neutral": 0.36792452830188677,
+        "positive": 0.9102222222222223
+      },
+      "macro_f1_ci95": [
+        0.6892888756684118,
+        0.7356336395568053
+      ],
+      "fit_seconds": 0.6855821630015271,
+      "predict_ms_per_1000": 55.22634802159929,
+      "n_features": 24323
+    },
+    {
+      "representation": "underthesea",
+      "classifier": "Naive Bayes",
+      "params": {
+        "alpha": 0.1
+      },
+      "dev_macro_f1": 0.6307855303134913,
+      "accuracy": 0.8192446043165468,
+      "macro_f1": 0.6156112364190293,
+      "per_class_f1": {
+        "negative": 0.8421645997745209,
+        "neutral": 0.1118421052631579,
+        "positive": 0.8928270042194093
+      },
+      "macro_f1_ci95": [
+        0.5971649471421886,
+        0.6354339839755955
+      ],
+      "fit_seconds": 0.7541155650014844,
+      "predict_ms_per_1000": 63.24792266175844,
+      "n_features": 24018
+    },
+    {
+      "representation": "underthesea",
+      "classifier": "Hồi quy logistic",
+      "params": {
+        "C": 1.0
+      },
+      "dev_macro_f1": 0.7496416417486991,
+      "accuracy": 0.8174460431654677,
+      "macro_f1": 0.7232261047474462,
+      "per_class_f1": {
+        "negative": 0.854449027695934,
+        "neutral": 0.4230769230769231,
+        "positive": 0.8921523634694815
+      },
+      "macro_f1_ci95": [
+        0.7004720837883317,
+        0.743551561090807
+      ],
+      "fit_seconds": 1.110894064000604,
+      "predict_ms_per_1000": 43.6849919070947,
+      "n_features": 24018
+    },
+    {
+      "representation": "underthesea",
+      "classifier": "SVM tuyến tính",
+      "params": {
+        "C": 0.1
+      },
+      "dev_macro_f1": 0.7337577576388762,
+      "accuracy": 0.83318345323741,
+      "macro_f1": 0.7037208159467703,
+      "per_class_f1": {
+        "negative": 0.8594104308390023,
+        "neutral": 0.3501199040767386,
+        "positive": 0.9016321129245699
+      },
+      "macro_f1_ci95": [
+        0.6818405267998551,
+        0.7261849892455383
+      ],
+      "fit_seconds": 0.8614034400015953,
+      "predict_ms_per_1000": 66.6776924465679,
+      "n_features": 24018
+    },
+    {
+      "representation": "pyvi",
+      "classifier": "Naive Bayes",
+      "params": {
+        "alpha": 0.1
+      },
+      "dev_macro_f1": 0.6462904386054092,
+      "accuracy": 0.8183453237410072,
+      "macro_f1": 0.6131636536556688,
+      "per_class_f1": {
+        "negative": 0.8422234699606962,
+        "neutral": 0.10631229235880399,
+        "positive": 0.8909551986475064
+      },
+      "macro_f1_ci95": [
+        0.5953342867543756,
+        0.6333270531885968
+      ],
+      "fit_seconds": 0.6692912689995865,
+      "predict_ms_per_1000": 66.94900000049999,
+      "n_features": 24318
+    },
+    {
+      "representation": "pyvi",
+      "classifier": "Hồi quy logistic",
+      "params": {
+        "C": 1.0
+      },
+      "dev_macro_f1": 0.7559162273905641,
+      "accuracy": 0.8210431654676259,
+      "macro_f1": 0.7256203858808137,
+      "per_class_f1": {
+        "negative": 0.8559766763848397,
+        "neutral": 0.4257602862254025,
+        "positive": 0.8951241950321988
+      },
+      "macro_f1_ci95": [
+        0.7028284882726727,
+        0.7464954053568378
+      ],
+      "fit_seconds": 1.1992400219987758,
+      "predict_ms_per_1000": 47.275472571763196,
+      "n_features": 24318
+    },
+    {
+      "representation": "pyvi",
+      "classifier": "SVM tuyến tính",
+      "params": {
+        "C": 0.1
+      },
+      "dev_macro_f1": 0.7444161509143506,
+      "accuracy": 0.8394784172661871,
+      "macro_f1": 0.7182940723442547,
+      "per_class_f1": {
+        "negative": 0.8577878103837472,
+        "neutral": 0.3867924528301887,
+        "positive": 0.9103019538188277
+      },
+      "macro_f1_ci95": [
+        0.6943817569544655,
+        0.7412863564037067
+      ],
+      "fit_seconds": 0.67935563500032,
+      "predict_ms_per_1000": 55.83430800342933,
+      "n_features": 24318
+    },
+    {
+      "representation": "N-gram ký tự",
+      "classifier": "Naive Bayes",
+      "params": {
+        "alpha": 0.1
+      },
+      "dev_macro_f1": 0.6576225235181058,
+      "accuracy": 0.7900179856115108,
+      "macro_f1": 0.6279872048348577,
+      "per_class_f1": {
+        "negative": 0.8073701842546064,
+        "neutral": 0.20596205962059622,
+        "positive": 0.8706293706293706
+      },
+      "macro_f1_ci95": [
+        0.6048357856658122,
+        0.6509200272510296
+      ],
+      "fit_seconds": 1.6918926540001848,
+      "predict_ms_per_1000": 190.4881146581685,
+      "n_features": 13424
+    },
+    {
+      "representation": "N-gram ký tự",
+      "classifier": "Hồi quy logistic",
+      "params": {
+        "C": 1.0
+      },
+      "dev_macro_f1": 0.7346630180690458,
+      "accuracy": 0.7936151079136691,
+      "macro_f1": 0.7056401980303443,
+      "per_class_f1": {
+        "negative": 0.8343409915356711,
+        "neutral": 0.40310077519379844,
+        "positive": 0.8794788273615635
+      },
+      "macro_f1_ci95": [
+        0.684622053700407,
+        0.7269947313305755
+      ],
+      "fit_seconds": 2.945830290000231,
+      "predict_ms_per_1000": 211.46775224806595,
+      "n_features": 13424
+    },
+    {
+      "representation": "N-gram ký tự",
+      "classifier": "SVM tuyến tính",
+      "params": {
+        "C": 0.3
+      },
+      "dev_macro_f1": 0.7280698685386272,
+      "accuracy": 0.8246402877697842,
+      "macro_f1": 0.7091856314543382,
+      "per_class_f1": {
+        "negative": 0.8493941142527409,
+        "neutral": 0.37735849056603776,
+        "positive": 0.900804289544236
+      },
+      "macro_f1_ci95": [
+        0.6875416542510777,
+        0.7311105647607584
+      ],
+      "fit_seconds": 2.9272062170002755,
+      "predict_ms_per_1000": 293.9618520687166,
+      "n_features": 13424
+    }
+  ],
+  "best": {
+    "representation": "QHĐ (cải tiến)",
+    "classifier": "Hồi quy logistic",
+    "params": {
+      "C": 1.0
+    },
+    "dev_macro_f1": 0.7613682228388082,
+    "accuracy": 0.825089928057554,
+    "macro_f1": 0.7307474517324547,
+    "per_class_f1": {
+      "negative": 0.8573092603377985,
+      "neutral": 0.436036036036036,
+      "positive": 0.8988970588235294
+    },
+    "macro_f1_ci95": [
+      0.7086273723429334,
+      0.7506205864638917
+    ],
+    "fit_seconds": 1.2370685080004478,
+    "predict_ms_per_1000": 48.79853956805268,
+    "n_features": 24323
+  },
+  "best_by_dev": {
+    "representation": "Maximum Matching",
+    "classifier": "Hồi quy logistic",
+    "params": {
+      "C": 1.0
+    },
+    "dev_macro_f1": 0.7643911702685308,
+    "accuracy": 0.8264388489208633,
+    "macro_f1": 0.7325492726115881,
+    "per_class_f1": {
+      "negative": 0.8581354950781702,
+      "neutral": 0.4408014571948998,
+      "positive": 0.8987108655616943
+    },
+    "macro_f1_ci95": [
+      0.709760796162646,
+      0.7536061215774735
+    ],
+    "fit_seconds": 1.0899333540000953,
+    "predict_ms_per_1000": 53.86264703240891,
+    "n_features": 24370
+  },
+  "ngram_study": {
+    "Âm tiết": {
+      "(1, 1)": 0.7139455194599801,
+      "(1, 2)": 0.7303758832974993
+    },
+    "Maximum Matching": {
+      "(1, 1)": 0.7207672554650472,
+      "(1, 2)": 0.7325492726115881
+    },
+    "QHĐ (cải tiến)": {
+      "(1, 1)": 0.7207026197149878,
+      "(1, 2)": 0.7307474517324547
+    },
+    "underthesea": {
+      "(1, 1)": 0.7179620976045588,
+      "(1, 2)": 0.7232261047474462
+    },
+    "pyvi": {
+      "(1, 1)": 0.7173201074776853,
+      "(1, 2)": 0.7256203858808137
+    }
+  },
+  "confusion_matrix": [
+    [
+      736,
+      80,
+      15
+    ],
+    [
+      89,
+      121,
+      53
+    ],
+    [
+      61,
+      91,
+      978
+    ]
+  ],
+  "ablation_no_normalization_macro_f1": 0.7229694569230789,
+  "underthesea_baseline": {
+    "n_samples": 1961,
+    "underthesea_accuracy": 0.7868434472208057,
+    "underthesea_seconds": 1.2091003859986813,
+    "ours_accuracy": 0.9388067312595615
+  }
+}

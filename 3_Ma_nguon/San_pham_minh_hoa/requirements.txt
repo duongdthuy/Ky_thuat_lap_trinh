@@ -1,0 +1,16 @@
+# Phiên bản Python: >= 3.10 (đã kiểm thử Python 3.13.18; trên Windows
+# các thư viện dưới đây đều có bản cài sẵn cho Python 3.10 - 3.14).
+# Cài đặt:  pip install -r requirements.txt
+# Cột chú thích bên phải là phiên bản nhóm đã dùng để chạy thực nghiệm.
+underthesea==9.5.0      # tách từ, gán nhãn từ loại, NER (CRF)
+pyvi==0.1.1             # tách từ, gán nhãn từ loại (CRF)
+scikit-learn>=1.3       # 1.9.1 - TF-IDF, Naive Bayes, Logistic, SVM
+numpy>=1.26             # 2.5.3
+pandas>=2.1             # 3.0.5
+matplotlib>=3.8         # 3.11.2 - vẽ biểu đồ kết quả
+scipy>=1.11             # 1.18.1 - ma trận thưa khi tinh chỉnh
+joblib>=1.3             # 1.6.0 - lưu/nạp mô hình
+psutil>=5.9             # 7.2.2 - đọc thông tin phần cứng
+streamlit>=1.68         # 1.68.0 - ứng dụng web (cột nút bấm)
+altair>=5.0             # 6.4.0 - biểu đồ mất mát, độ chính xác theo epoch
+pytest>=8.0             # 9.1.1 - kiểm thử đơn vị

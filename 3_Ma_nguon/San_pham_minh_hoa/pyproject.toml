@@ -1,0 +1,26 @@
+[project]
+name = "vnsa"
+version = "1.0.0"
+description = "Xử lý ngôn ngữ tự nhiên tiếng Việt và phân tích cảm xúc bình luận"
+requires-python = ">=3.10"
+
+[tool.ruff]
+line-length = 79
+target-version = "py310"
+extend-exclude = ["*.ipynb"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "N", "B", "UP"]
+ignore = ["UP035", "B905"]
+
+[tool.ruff.lint.per-file-ignores]
+# ký hiệu toán học quen dùng: ma trận X, trọng số W
+"vnsa/finetune.py" = ["N803", "N806"]
+"vnsa/features.py" = ["N803", "N806"]
+"vnsa/linear.py" = ["N803", "N806"]
+"vnsa/smoothed.py" = ["N803", "N806"]
+"tests/test_finetune.py" = ["N806"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = ["ignore::SyntaxWarning"]
